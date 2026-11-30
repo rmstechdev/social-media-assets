@@ -1,0 +1,95 @@
+{%- comment -%} PuzzleVybe collection tiles. Image falls back to the first product photo when a collection has no image. {%- endcomment -%}
+<div class="pv-section pv-cgrid">
+  <div class="pv-wrap">
+    <div class="pv-head">
+      {%- if section.settings.heading != blank -%}<h2>{{ section.settings.heading }}</h2>{%- endif -%}
+      <a href="{{ routes.collections_url }}">See all collections</a>
+    </div>
+    <ul class="pv-cgrid__list" role="list">
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'custom' -%}
+          {%- assign cp = block.settings.product -%}
+          {%- assign cimg = block.settings.image | default: cp.featured_image -%}
+          <li class="pv-cgrid__item" {{ block.shopify_attributes }}>
+            <a class="pv-cgrid__card pv-cgrid__card--custom" href="{{ cp.url | default: block.settings.link | default: '#' }}">
+              <span class="pv-cgrid__media">
+                {%- if cimg -%}
+                  {{ cimg | image_url: width: 800 | image_tag: loading: 'lazy', sizes: '(min-width: 1200px) 16vw, (min-width: 750px) 25vw, 50vw', widths: '300, 500, 800', alt: block.settings.title, class: 'pv-cgrid__img' }}
+                {%- endif -%}
+              </span>
+              <span class="pv-cgrid__label">
+                <span class="pv-cgrid__title">{{ block.settings.title }}</span>
+                <span class="pv-cgrid__count">{{ block.settings.text }}</span>
+              </span>
+            </a>
+          </li>
+          {%- continue -%}
+        {%- endif -%}
+        {%- assign c = block.settings.collection -%}
+        {%- if c == blank -%}{%- continue -%}{%- endif -%}
+        {%- assign img = c.image | default: c.products.first.featured_image -%}
+        <li class="pv-cgrid__item" {{ block.shopify_attributes }}>
+          <a class="pv-cgrid__card" href="{{ c.url }}">
+            <span class="pv-cgrid__media">
+              {%- if img -%}
+                {{ img | image_url: width: 800 | image_tag: loading: 'lazy', sizes: '(min-width: 1200px) 16vw, (min-width: 750px) 25vw, 50vw', widths: '300, 500, 800', alt: c.title, class: 'pv-cgrid__img' }}
+              {%- endif -%}
+            </span>
+            <span class="pv-cgrid__label">
+              <span class="pv-cgrid__title">{{ block.settings.label | default: c.title }}</span>
+              <span class="pv-cgrid__count">{{ c.products_count }} {% if c.products_count == 1 %}puzzle{% else %}puzzles{% endif %}</span>
+            </span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</div>
+
+{% style %}
+  .pv-cgrid__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  @media (min-width: 750px) { .pv-cgrid__list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } }
+  @media (min-width: 1200px) { .pv-cgrid__list { grid-template-columns: repeat(6, minmax(0, 1fr)); } .pv-cgrid__title { font-size: 1rem; } }
+  .pv-cgrid__card { display: flex; flex-direction: column; height: 100%; background: #fff; border: 2px solid #000; color: #000; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
+  .pv-cgrid__card:hover { transform: translate(-3px, -3px); box-shadow: 6px 6px 0 #000; }
+  .pv-cgrid__card:focus-visible { outline: 3px solid #000; outline-offset: 3px; }
+  .pv-cgrid__media { display: block; aspect-ratio: 1 / 1; overflow: hidden; background: #e9fdff; border-bottom: 2px solid #000; }
+  .pv-cgrid__img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pv-cgrid__label { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px 14px; }
+  .pv-cgrid__title { font-family: var(--font-heading--family); font-weight: 700; font-size: 1.15rem; line-height: 1.15; text-transform: uppercase; letter-spacing: .02em; }
+  .pv-cgrid__count { font-size: .875rem; color: #333; }
+  .pv-cgrid__card--custom { background: #ffc93c; }
+  .pv-cgrid__card--custom .pv-cgrid__count { color: #000; font-weight: 600; }
+{% endstyle %}
+
+{% schema %}
+{
+  "name": "PuzzleVybe collections",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Shop by collection" }
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Collection",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "text", "id": "label", "label": "Label override" }
+      ]
+    },
+    {
+      "type": "custom",
+      "name": "Create your own card",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Product" },
+        { "type": "image_picker", "id": "image", "label": "Image (optional)" },
+        { "type": "url", "id": "link", "label": "Link (if no product)" },
+        { "type": "text", "id": "title", "label": "Title", "default": "Create your own" },
+        { "type": "text", "id": "text", "label": "Text", "default": "Your photo as a puzzle" }
+      ]
+    }
+  ],
+  "max_blocks": 12,
+  "presets": [{ "name": "PuzzleVybe collections" }]
+}
+{% endschema %}

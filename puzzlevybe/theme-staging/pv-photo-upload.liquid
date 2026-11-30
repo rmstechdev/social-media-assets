@@ -1,0 +1,127 @@
+{%- liquid
+  assign p = closest.product
+  assign form_id = 'BuyButtons-ProductForm-' | append: section.id
+-%}
+{%- if p -%}
+  <div class="pv-upload" {{ block.shopify_attributes }} data-form="{{ form_id }}">
+    <label class="pv-upload__label" for="PvPhoto-{{ block.id }}">
+      <strong>1. Upload your photo</strong>
+      <span>JPG or PNG, up to 20 MB</span>
+    </label>
+    <input
+      class="pv-upload__input"
+      id="PvPhoto-{{ block.id }}"
+      type="file"
+      name="properties[Your photo]"
+      accept=".jpg,.jpeg,.png,image/jpeg,image/png"
+      form="{{ form_id }}"
+      required
+    >
+    <div class="pv-upload__preview" hidden>
+      <img alt="Your uploaded photo">
+      <p class="pv-upload__msg" aria-live="polite"></p>
+    </div>
+    <p class="pv-upload__req">
+      Sharpest results: 2250 &times; 1530 px for 300 pieces, 3075 &times; 2250 px for 500, 4425 &times; 2955 px for 1000.
+      Smaller photos can often be enhanced; we'll contact you if a photo is too small to print well.
+    </p>
+    <label class="pv-upload__agree">
+      <input type="checkbox" name="properties[Photo guidelines]" value="Agreed" form="{{ form_id }}" required>
+      <span>
+        I have the right to use this photo, and it isn't graphic, explicit or otherwise inappropriate.
+        Every photo is reviewed before printing; photos that don't meet our guidelines are refunded in full.
+      </span>
+    </label>
+  </div>
+
+  <style>
+    /* Express checkout would skip the photo upload, so it is hidden on this page only */
+    .accelerated-checkout-block, shopify-accelerated-checkout, .shopify-payment-button { display: none !important; }
+  </style>
+  <script>
+    (function () {
+      var root = document.currentScript.parentNode.querySelector('.pv-upload[data-form]');
+      var input = root.querySelector('.pv-upload__input');
+      var prev = root.querySelector('.pv-upload__preview');
+      var img = prev.querySelector('img');
+      var msg = root.querySelector('.pv-upload__msg');
+      var form = document.getElementById(root.dataset.form);
+      var MIN = {
+        {%- for v in p.variants -%}
+          {%- assign n = v.option1 | plus: 0 -%}
+          "{{ v.id }}": {% if n >= 1000 %}[4425, 2955, "1000"]{% elsif n >= 500 %}[3075, 2250, "500"]{% else %}[2250, 1530, "300"]{% endif %}{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      };
+      var dims = null;
+
+      function variantId() {
+        var el = form && form.querySelector('input[name="id"]');
+        return el ? el.value : '';
+      }
+
+      function check() {
+        if (!dims) return;
+        var need = MIN[variantId()] || MIN[Object.keys(MIN)[0]];
+        var longS = Math.max(dims[0], dims[1]), shortS = Math.min(dims[0], dims[1]);
+        var ok = longS >= need[0] && shortS >= need[1];
+        msg.className = 'pv-upload__msg ' + (ok ? 'is-ok' : 'is-warn');
+        msg.textContent = ok
+          ? 'Great: ' + dims[0] + ' × ' + dims[1] + ' px is sharp enough for ' + need[2] + ' pieces.'
+          : 'Heads up: ' + dims[0] + ' × ' + dims[1] + ' px is smaller than ideal for ' + need[2] +
+            ' pieces. We’ll enhance it, or contact you if it can’t print well. A smaller size or the original full-size photo prints sharper.';
+      }
+
+      input.addEventListener('change', function () {
+        var f = input.files && input.files[0];
+        dims = null;
+        input.setCustomValidity('');
+        if (!f) { prev.hidden = true; return; }
+        if (!/^image\/(jpeg|png)$/.test(f.type)) {
+          input.setCustomValidity('Please choose a JPG or PNG photo.');
+          input.reportValidity();
+          prev.hidden = true;
+          return;
+        }
+        if (f.size > 20 * 1024 * 1024) {
+          input.setCustomValidity('Please choose a photo under 20 MB.');
+          input.reportValidity();
+          prev.hidden = true;
+          return;
+        }
+        var url = URL.createObjectURL(f);
+        img.onload = function () { dims = [img.naturalWidth, img.naturalHeight]; check(); };
+        img.src = url;
+        prev.hidden = false;
+        msg.textContent = '';
+      });
+
+      document.addEventListener('change', function (e) {
+        if (e.target !== input) setTimeout(check, 400);
+      });
+    })();
+  </script>
+{%- endif -%}
+
+{% stylesheet %}
+  .pv-upload { display: grid; gap: 10px; padding: 16px; border: 2px dashed #000; background: #f4fdfc; }
+  .pv-upload__label { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font-size: 1rem; }
+  .pv-upload__label span { font-size: .875rem; color: #333; }
+  .pv-upload__input { font-size: .9375rem; max-width: 100%; }
+  .pv-upload__preview { display: grid; grid-template-columns: 96px 1fr; gap: 12px; align-items: center; }
+  .pv-upload__preview[hidden] { display: none; }
+  .pv-upload__preview img { width: 96px; height: 96px; object-fit: cover; border: 1px solid #000; }
+  .pv-upload__msg { margin: 0; font-size: .875rem; line-height: 1.45; }
+  .pv-upload__msg.is-ok { color: #0b6b5f; }
+  .pv-upload__msg.is-warn { color: #8a4b00; }
+  .pv-upload__req { margin: 0; font-size: .8125rem; line-height: 1.5; color: #333; }
+  .pv-upload__agree { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; font-size: .8125rem; line-height: 1.5; }
+  .pv-upload__agree input { margin-top: 3px; width: 18px; height: 18px; }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Photo upload",
+  "settings": [],
+  "presets": [{ "name": "Photo upload" }]
+}
+{% endschema %}
