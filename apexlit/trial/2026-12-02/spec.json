@@ -1,0 +1,437 @@
+{
+ "reels": [
+  {
+   "id": "al-trial-w2-layoff-survival-workbook",
+   "book": "The Layoff Survival Workbook",
+   "page": "https://www.apexlitpublishinggroup.com/books/9-the-layoff-survival-workbook/",
+   "type": "problem_solution",
+   "cover": "apexlit/trial/covers/layoff.jpg",
+   "caption": "Just got laid off and not sure what to handle first: the money, the resume, or yourself?\n\nThe Layoff Survival Workbook is a practical guide for working through the financial decisions and the career rebuilding that come after a layoff. It helps you plan your next steps so you can move forward with confidence.\n\nTake it one page at a time. You don't have to figure it all out today.\n\n📘 The Layoff Survival Workbook: A Practical Guide to Managing Your Finances, Rebuilding Your Career and Moving Forward with Confidence, from ApexLit Publishing\n📖 Get it: apexlitpublishinggroup.com/books/9-the-layoff-survival-workbook/\n🔗 Link in bio\n\n#ApexLitPublishing #Layoff #JobLoss #CareerChange #JobSearch #PersonalFinance #CareerComeback #Workbook #NextChapter #Resilience",
+   "dueAt": "2026-12-02T10:45:00-05:00",
+   "ai": false,
+   "music": "Better Days: Uplifting Deep House Anthems Vol. 1/Keep On Rising.mp3",
+   "audio_start": 97,
+   "video_frames": {
+    "problem": "Just got\nlaid off?",
+    "why": "The next step is\neasier with a plan",
+    "answer_label": "THE WORKBOOK",
+    "points": [
+     "Your finances",
+     "Your career",
+     "Your next steps"
+    ],
+    "cta": "Plan your next chapter"
+   },
+   "theme": {
+    "bg": "#13294b",
+    "panel": "#1f4270",
+    "fg": "#ffffff",
+    "accent": "#7bc47f"
+   },
+   "imprint": "ApexLit Publishing",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-layoff-survival-workbook.mp4"
+  },
+  {
+   "id": "al-trial-w2-shades-of-motherhood",
+   "book": "Shades of Motherhood",
+   "page": "https://www.apexlitpublishinggroup.com/books/43-shades-of-motherhood/",
+   "type": "identity",
+   "cover": "apexlit/trial/covers/motherhood.jpg",
+   "caption": "For the woman who held it all together, and still found time to braid your hair before school.\n\nShades of Motherhood is a coloring book celebrating Black motherhood, made for family-themed creative time. Bring your own colors to every page.\n\nColor it with your mom, your daughter or your sisters, or pick one up for the mother who raised you. Print edition on Amazon, printable PDF on Etsy.\n\n🎨 Shades of Motherhood: A Coloring Book Celebrating Black Motherhood, from Cocoa Butter Books\n📖 Get it: apexlitpublishinggroup.com/books/43-shades-of-motherhood/\n🔗 Link in bio\n\n#CocoaButterBooks #ShadesOfMotherhood #BlackMotherhood #BlackMoms #AdultColoringBook #ColoringForAdults #BlackArt #BlackFamily #MomLife #ColoringTime",
+   "dueAt": "2026-12-02T17:45:00-05:00",
+   "ai": false,
+   "music": "Better Days: Uplifting Deep House Anthems Vol. 1/You Are Enough.mp3",
+   "audio_start": 63,
+   "video_frames": {
+    "hook": "Motherhood,\nin every\nshade.",
+    "hook_sub": "Celebrating Black mothers.",
+    "points": [
+     "Black motherhood",
+     "Family-themed pages",
+     "Print or printable PDF"
+    ],
+    "cta": "Find it at the link in bio"
+   },
+   "theme": {
+    "bg": "#4a0f14",
+    "panel": "#7a1b22",
+    "fg": "#fff6f0",
+    "accent": "#f3b7a6"
+   },
+   "imprint": "Cocoa Butter Books",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-shades-of-motherhood.mp4"
+  },
+  {
+   "id": "al-trial-w2-agentic-ai-it-pros",
+   "book": "A Quick Guide to Agentic AI for IT Professionals",
+   "page": "https://www.apexlitpublishinggroup.com/books/72-a-quick-guide-to-agentic-ai-for-it-professionals/",
+   "type": "problem_solution",
+   "cover": "apexlit/trial/covers/agentic-ai.jpg",
+   "caption": "Everyone is talking about AI agents. Your job is figuring out how they would actually fit into the systems you run.\n\nA Quick Guide to Agentic AI for IT Professionals is a short guide for IT professionals who want a clear look at agent-based systems. It covers agentic AI architectures, governance, AI operations and enterprise automation.\n\nIt looks at how agent-based systems fit into modern technology environments, so you can think it through before your team builds anything.\n\n💻 A Quick Guide to Agentic AI for IT Professionals: Architectures, Governance, AI Operations, and Enterprise Automation, from TechVerse Technology Books\n📖 Get it: apexlitpublishinggroup.com/books/72-a-quick-guide-to-agentic-ai-for-it-professionals/\n🔗 Link in bio\n\n#TechVerseBooks #AgenticAI #AIAgents #ITProfessionals #EnterpriseAI #AIGovernance #AIOps #Automation #TechCareers",
+   "dueAt": "2026-12-03T10:45:00-05:00",
+   "ai": false,
+   "music": "Afro House Instrumentals for Work & Driving/No Red Lights.mp3",
+   "audio_start": 51,
+   "video_frames": {
+    "problem": "AI agents\nin your stack?",
+    "why": "Know how they fit\nbefore you build",
+    "answer_label": "THE GUIDE",
+    "points": [
+     "Agent architectures",
+     "Governance",
+     "AI operations"
+    ],
+    "cta": "Find it at the link in bio"
+   },
+   "theme": {
+    "bg": "#0a1730",
+    "panel": "#16305c",
+    "fg": "#ffffff",
+    "accent": "#f5c242"
+   },
+   "imprint": "TechVerse Technology Books",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-agentic-ai-it-pros.mp4"
+  },
+  {
+   "id": "al-trial-w2-frugal-living",
+   "book": "Frugal Living",
+   "page": "https://www.apexlitpublishinggroup.com/books/62-frugal-living/",
+   "type": "problem_solution",
+   "cover": "apexlit/trial/covers/frugal-living.jpg",
+   "caption": "Paycheck in, paycheck out, and you're not sure where it all went?\n\nFrugal Living shares easy money-saving tips to help you spend less, save money and work toward financial stability. It's all about the everyday money decisions you make anyway.\n\nPick one tip this week, try it, and watch what it adds up to.\n\n🐷 Frugal Living: Easy Money Saving Tips to Help You Spend Less, Save Money, and Achieve Financial Stability by Kirani Jamese, from ApexLit Publishing\n📖 Get it: apexlitpublishinggroup.com/books/62-frugal-living/\n🔗 Link in bio\n\n#ApexLitPublishing #FrugalLiving #SaveMoney #Budgeting #MoneyTips #PersonalFinance #FinancialFreedom #SpendLess #MoneySaving #FinancialStability",
+   "dueAt": "2026-12-03T17:45:00-05:00",
+   "ai": false,
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Study Flow.mp3",
+   "audio_start": 12,
+   "video_frames": {
+    "problem": "Money gone\nbefore the\nmonth is?",
+    "why": "Small choices\nadd up",
+    "answer_label": "THE GUIDE",
+    "points": [
+     "Spend less",
+     "Save more",
+     "Build stability"
+    ],
+    "cta": "Start saving today"
+   },
+   "theme": {
+    "bg": "#3a1420",
+    "panel": "#5c2232",
+    "fg": "#fff8f2",
+    "accent": "#f4b6c2"
+   },
+   "imprint": "ApexLit Publishing",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-frugal-living.mp4"
+  },
+  {
+   "id": "al-trial-w2-caregiver-organizer",
+   "book": "The Caregiver Organizer",
+   "page": "https://www.apexlitpublishinggroup.com/books/8-the-caregiver-organizer/",
+   "type": "problem_solution",
+   "cover": "apexlit/trial/covers/caregiver.jpg",
+   "caption": "Caring for a parent or loved one, with appointments, notes and paperwork scattered everywhere?\n\nThe Caregiver Organizer keeps the forms, trackers and care information you need together in one place. It's built around the everyday details of managing someone's care.\n\nKeep it by the door or in the car, and have what you need when you need it.\n\n🗂️ The Caregiver Organizer: Essential Forms, Trackers & Resources for Managing a Loved One's Care, from ApexLit Publishing\n📖 Get it: apexlitpublishinggroup.com/books/8-the-caregiver-organizer/\n🔗 Link in bio\n\n#ApexLitPublishing #Caregiver #Caregiving #FamilyCaregiver #CaregiverSupport #AgingParents #GetOrganized #ElderCare #CareTracker #Organizer",
+   "dueAt": "2026-12-04T10:45:00-05:00",
+   "ai": false,
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Cracked Vinyl Reverie (1).mp3",
+   "audio_start": 161,
+   "video_frames": {
+    "problem": "Caring for\na loved one?",
+    "why": "Keep every detail\nin one place",
+    "answer_label": "THE ORGANIZER",
+    "points": [
+     "Essential forms",
+     "Care trackers",
+     "Key resources"
+    ],
+    "cta": "Get organized"
+   },
+   "theme": {
+    "bg": "#1d2b3a",
+    "panel": "#33475e",
+    "fg": "#fbf7ef",
+    "accent": "#e3c27a"
+   },
+   "imprint": "ApexLit Publishing",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-caregiver-organizer.mp4"
+  },
+  {
+   "id": "al-trial-w2-black-college-majorettes",
+   "book": "Black College Majorettes",
+   "page": "https://www.apexlitpublishinggroup.com/books/27-black-college-majorettes/",
+   "type": "identity",
+   "cover": "apexlit/trial/covers/majorettes.jpg",
+   "caption": "The band starts up, and every eye in the stands goes straight to the majorettes.\n\nBlack College Majorettes is a coloring book celebrating Black college majorette culture, a creative tribute to the energy and style of collegiate performance.\n\nPut on a band cadence, grab your pencils and give every uniform your own colors. Print edition on Amazon, printable PDF on Etsy.\n\n💃🏾 Black College Majorettes, from Cocoa Butter Books\n📖 Get it: apexlitpublishinggroup.com/books/27-black-college-majorettes/\n🔗 Link in bio\n\n#CocoaButterBooks #BlackCollegeMajorettes #Majorettes #HBCU #HBCUBand #AdultColoringBook #BlackCulture #ColoringForAdults #BlackArt #ColoringTime",
+   "dueAt": "2026-12-04T17:45:00-05:00",
+   "ai": false,
+   "music": "Better Days: Uplifting Deep House Anthems Vol. 1/Choose Happy.mp3",
+   "audio_start": 50,
+   "video_frames": {
+    "hook": "The band\nplays. They\nstrut.",
+    "hook_sub": "Now color the culture.",
+    "points": [
+     "Majorette culture",
+     "Energy and style",
+     "Print or printable PDF"
+    ],
+    "cta": "Find it at the link in bio"
+   },
+   "theme": {
+    "bg": "#3b2218",
+    "panel": "#8a5a3c",
+    "fg": "#fbf3ea",
+    "accent": "#f0c9a0"
+   },
+   "imprint": "Cocoa Butter Books",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-black-college-majorettes.mp4"
+  },
+  {
+   "id": "al-trial-w2-you-can-beat-imposter-syndrome",
+   "book": "You Can Beat Imposter Syndrome",
+   "page": "https://www.apexlitpublishinggroup.com/books/65-you-can-beat-imposter-syndrome/",
+   "type": "problem_solution",
+   "cover": "apexlit/trial/covers/imposter.jpg",
+   "caption": "Got the job, the promotion, the seat at the table, and still waiting for someone to say you don't belong?\n\nYou Can Beat Imposter Syndrome helps you recognize imposter feelings and the fear of being \"exposed.\" It focuses on confidence and on how to respond when self-doubt shows up.\n\nRead it before the next big meeting, and walk in like you earned it.\n\n💡 You Can Beat Imposter Syndrome by Kirani Jamese, from ApexLit Publishing\n📖 Get it: apexlitpublishinggroup.com/books/65-you-can-beat-imposter-syndrome/\n🔗 Link in bio\n\n#ApexLitPublishing #ImposterSyndrome #SelfDoubt #Confidence #CareerGrowth #CareerAdvice #Mindset #SelfBelief #WorkLife #PersonalGrowth",
+   "dueAt": "2026-12-05T10:45:00-05:00",
+   "ai": false,
+   "music": "Better Days: Uplifting Deep House Anthems Vol. 1/Know What You Stand For.mp3",
+   "audio_start": 147,
+   "video_frames": {
+    "problem": "Afraid they'll\nfind you out?",
+    "why": "Self-doubt is\nsomething you\ncan answer",
+    "answer_label": "THE GUIDE",
+    "points": [
+     "Name the feeling",
+     "Answer self-doubt",
+     "Build confidence"
+    ],
+    "cta": "Own your seat at the table"
+   },
+   "theme": {
+    "bg": "#123b2e",
+    "panel": "#1d5a45",
+    "fg": "#ffffff",
+    "accent": "#f2d25c"
+   },
+   "imprint": "ApexLit Publishing",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-you-can-beat-imposter-syndrome.mp4"
+  },
+  {
+   "id": "al-trial-w2-grandmas-kitchen",
+   "book": "Grandma's Kitchen",
+   "page": "https://www.apexlitpublishinggroup.com/books/82-grandmas-kitchen/",
+   "type": "identity",
+   "cover": "apexlit/trial/covers/grandma.png",
+   "caption": "Some recipes were never written down. They live in a pinch of this and a story about who taught her.\n\nGrandma's Kitchen is a family recipe keepsake journal for anyone who wants to save the family's cooking in one place. It has room to record your family recipes and the stories that go with them.\n\nSit down with Grandma, an aunt or your mom, write it all down together, and make something to pass down through generations.\n\n🍲 Grandma's Kitchen: A Family Recipe Keepsake Journal, from ApexLit Publishing\n📖 Get it: apexlitpublishinggroup.com/books/82-grandmas-kitchen/\n🔗 Link in bio\n\n#ApexLitPublishing #GrandmasKitchen #FamilyRecipes #RecipeJournal #KeepsakeJournal #FamilyHeritage #FamilyTime #HomeCooking #FamilyStories",
+   "dueAt": "2026-12-05T17:45:00-05:00",
+   "ai": false,
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Cognac Groove.mp3",
+   "audio_start": 77,
+   "video_frames": {
+    "hook": "Write down\nher recipes\nwhile you can.",
+    "hook_sub": "And the stories behind them.",
+    "points": [
+     "Family recipes",
+     "The stories behind them",
+     "Passed down for years"
+    ],
+    "cta": "Find it at the link in bio"
+   },
+   "theme": {
+    "bg": "#36060d",
+    "panel": "#7a101d",
+    "fg": "#fbfaf8",
+    "accent": "#e8b4a0"
+   },
+   "imprint": "ApexLit Publishing",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-grandmas-kitchen.mp4"
+  },
+  {
+   "id": "al-trial-w2-senior-cursive-handwriting",
+   "book": "Large Print Cursive Handwriting Workbook for Seniors",
+   "page": "https://www.apexlitpublishinggroup.com/books/2-large-print-cursive-handwriting-workbook-for-seniors/",
+   "type": "problem_solution",
+   "cover": "apexlit/trial/covers/senior-cursive.jpg",
+   "caption": "Remember when you wrote every letter and card by hand in cursive?\n\nLarge Print Cursive Handwriting Workbook for Seniors offers gentle cursive practice in large print. It's made for seniors who want to make time for handwriting at their own comfortable pace.\n\nA few minutes with a pen and a cup of tea. Pick one up for yourself, or for a parent who loves to write.\n\n✍️ Large Print Cursive Handwriting Workbook for Seniors: Gentle Handwriting Practice to Help Support Memory, Fine Motor Skills, and Confidence, from ApexLit Publishing\n📖 Get it: apexlitpublishinggroup.com/books/2-large-print-cursive-handwriting-workbook-for-seniors/\n🔗 Link in bio\n\n#ApexLitPublishing #Cursive #Handwriting #Seniors #LargePrint #HandwritingPractice #ActiveAging #Penmanship #GiftsForGrandparents #Workbook",
+   "dueAt": "2026-12-06T10:45:00-05:00",
+   "ai": false,
+   "music": "Afro House Instrumentals for Work & Driving/Ocean Road.mp3",
+   "audio_start": 69,
+   "video_frames": {
+    "problem": "Miss writing\nin cursive?",
+    "why": "Pick up the pen\nagain, gently",
+    "answer_label": "THE WORKBOOK",
+    "points": [
+     "Large print pages",
+     "Gentle practice",
+     "Your own pace"
+    ],
+    "cta": "A gift for Mom, Dad or you"
+   },
+   "theme": {
+    "bg": "#1d2b45",
+    "panel": "#f3e6cf",
+    "fg": "#ffffff",
+    "accent": "#e9c98b"
+   },
+   "imprint": "ApexLit Publishing",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-senior-cursive-handwriting.mp4"
+  },
+  {
+   "id": "al-trial-w2-exam-prep-math-grade-6",
+   "book": "Exam Prep Math Activity Book Grade 6",
+   "page": "https://www.apexlitpublishinggroup.com/books/15-exam-prep-math-activity-book-grade-6/",
+   "type": "problem_solution",
+   "cover": "apexlit/trial/covers/exam-prep-grade-6.jpg",
+   "caption": "Sixth grade math moves fast, and ratios, fractions and algebra can start to feel shaky.\n\nExam Prep Math Activity Book Grade 6 is a math practice book for sixth graders getting ready for tests. It covers addition, subtraction, multiplication, division, algebra, ratios and fractions.\n\nUse it alongside classroom learning or for independent review at home, a little at a time.\n\n📚 Exam Prep Math Activity Book Grade 6: Addition, Subtraction, Multiplication, Division, Algebra, Ratio, Fraction Test Prep for 6th Graders, from Bright Minds Prep\n📖 Get it: apexlitpublishinggroup.com/books/15-exam-prep-math-activity-book-grade-6/\n🔗 Link in bio\n\n#BrightMindsPrep #6thGradeMath #SixthGrade #MathPractice #TestPrep #MiddleSchoolMath #Homeschool #LearningTogether #MathWorkbook",
+   "dueAt": "2026-12-06T17:45:00-05:00",
+   "ai": false,
+   "music": "Afro House Instrumentals for Work & Driving/Clocked Out.mp3",
+   "audio_start": 92,
+   "video_frames": {
+    "problem": "6th grade\nmath feeling\nshaky?",
+    "why": "Steady practice\nbuilds confidence",
+    "answer_label": "START HERE",
+    "points": [
+     "Arithmetic practice",
+     "Algebra and ratios",
+     "Fractions review"
+    ],
+    "cta": "Practice math together"
+   },
+   "theme": {
+    "bg": "#1f3a5f",
+    "panel": "#f6c33b",
+    "fg": "#ffffff",
+    "accent": "#f6c33b",
+    "panel_fg": "#1f3a5f"
+   },
+   "imprint": "Bright Minds Prep",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-exam-prep-math-grade-6.mp4"
+  },
+  {
+   "id": "al-trial-w2-surviving-80-hour-work-week",
+   "book": "Surviving the 80-Hour Work Week",
+   "page": "https://www.apexlitpublishinggroup.com/books/64-surviving-the-80-hour-work-week/",
+   "type": "problem_solution",
+   "cover": "apexlit/trial/covers/80-hour.jpg",
+   "caption": "Back-to-back shifts, late nights at the desk, and the week still isn't over?\n\nSurviving the 80-Hour Work Week is a quick guide for people in high-demand jobs. It shares strategies for managing stress and navigating a demanding work schedule.\n\nKeep it in your bag and read a section on the commute or between shifts.\n\n⏰ Surviving the 80-Hour Work Week: Quick Strategies for Managing Stress and Achieving Success in High-Demand Jobs by Kirani Jamese, from ApexLit Publishing\n📖 Get it: apexlitpublishinggroup.com/books/64-surviving-the-80-hour-work-week/\n🔗 Link in bio\n\n#ApexLitPublishing #WorkLifeBalance #StressManagement #LongHours #Burnout #Hustle #CareerSuccess #ShiftWork #WorkingProfessional #Productivity",
+   "dueAt": "2026-12-07T10:45:00-05:00",
+   "ai": false,
+   "music": "Afro House Instrumentals for Work & Driving/One More Exit.mp3",
+   "audio_start": 136,
+   "video_frames": {
+    "problem": "Working 80\nhours a week?",
+    "why": "Long hours need\na better strategy",
+    "answer_label": "THE GUIDE",
+    "points": [
+     "Quick strategies",
+     "Managing stress",
+     "High-demand jobs"
+    ],
+    "cta": "Work smarter, not just longer"
+   },
+   "theme": {
+    "bg": "#2c2752",
+    "panel": "#4a4380",
+    "fg": "#ffffff",
+    "accent": "#f7c948"
+   },
+   "imprint": "ApexLit Publishing",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-surviving-80-hour-work-week.mp4"
+  },
+  {
+   "id": "al-trial-w2-shades-of-fatherhood",
+   "book": "Shades of Fatherhood",
+   "page": "https://www.apexlitpublishinggroup.com/books/42-shades-of-fatherhood/",
+   "type": "identity",
+   "cover": "apexlit/trial/covers/fatherhood.jpg",
+   "caption": "The dad who taught you to ride a bike, showed up to every game, and still calls to check if you got home.\n\nShades of Fatherhood is a coloring book celebrating Black fathers. It puts family and fatherhood at the center of a creative activity you can share.\n\nColor a page with Dad, or with your kids on a slow afternoon. Print edition on Amazon, printable PDF on Etsy.\n\n🎨 Shades of Fatherhood: A Coloring Book Celebrating Black Fathers, from Cocoa Butter Books\n📖 Get it: apexlitpublishinggroup.com/books/42-shades-of-fatherhood/\n🔗 Link in bio\n\n#CocoaButterBooks #ShadesOfFatherhood #BlackFathers #BlackDads #DadLife #AdultColoringBook #ColoringForAdults #BlackFamily #BlackArt #Fatherhood",
+   "dueAt": "2026-12-07T17:45:00-05:00",
+   "ai": false,
+   "music": "Better Days: Uplifting Deep House Anthems Vol. 1/Just Be You.mp3",
+   "audio_start": 161,
+   "video_frames": {
+    "hook": "Dad deserves\nhis own\npages.",
+    "hook_sub": "Celebrating Black fathers.",
+    "points": [
+     "Black fathers",
+     "Family at the center",
+     "Print or printable PDF"
+    ],
+    "cta": "Find it at the link in bio"
+   },
+   "theme": {
+    "bg": "#163a34",
+    "panel": "#24564d",
+    "fg": "#f6fbf8",
+    "accent": "#a9dccb"
+   },
+   "imprint": "Cocoa Butter Books",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-shades-of-fatherhood.mp4"
+  },
+  {
+   "id": "al-trial-w2-protect-home-from-scammers",
+   "book": "Protect Your Home From Scammers",
+   "page": "https://www.apexlitpublishinggroup.com/books/83-protect-your-home-from-scammers/",
+   "type": "problem_solution",
+   "cover": "apexlit/trial/covers/scammers.jpg",
+   "caption": "Your home may be the biggest thing you own. Would you spot deed fraud or a foreclosure scam before it was too late?\n\nProtect Your Home From Scammers explains deed fraud, foreclosure rescue schemes, predatory offers and financial exploitation in plain language. It includes warning-sign checklists, questions to ask before signing property documents, guidance for helping an aging parent, and a personal home protection plan.\n\n🏠 Protect Your Home From Scammers: A Practical Guide to Preventing Deed Fraud, Property Theft, Foreclosure Scams, and Financial Exploitation, from ApexLit Publishing\n📖 Get it: apexlitpublishinggroup.com/books/83-protect-your-home-from-scammers/\n🔗 Link in bio\n\n#ApexLitPublishing #DeedFraud #ScamAwareness #Homeowner #HomeProtection #FraudPrevention #ElderFraud #AgingParents #RealEstate #ProtectYourHome",
+   "dueAt": "2026-12-08T10:45:00-05:00",
+   "ai": false,
+   "music": "Afro House Instrumentals for Work & Driving/Coastal Motion.mp3",
+   "audio_start": 159,
+   "video_frames": {
+    "problem": "Is your home\nreally safe from\nscammers?",
+    "why": "Know the warning\nsigns first",
+    "answer_label": "THE GUIDE",
+    "points": [
+     "Spot deed fraud",
+     "Questions to ask",
+     "A protection plan"
+    ],
+    "cta": "Protect what you own"
+   },
+   "theme": {
+    "bg": "#0d1f3c",
+    "panel": "#1b3561",
+    "fg": "#ffffff",
+    "accent": "#f5b83d"
+   },
+   "imprint": "ApexLit Publishing",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-protect-home-from-scammers.mp4"
+  },
+  {
+   "id": "al-trial-w2-grade-3-reading-comprehension",
+   "book": "Grade 3 Reading Comprehension Workbook",
+   "page": "https://www.apexlitpublishinggroup.com/books/17-grade-3-reading-comprehension-workbook/",
+   "type": "problem_solution",
+   "cover": "apexlit/trial/covers/grade3.png",
+   "caption": "Your third grader reads every word, then can't tell you what the story was about?\n\nGrade 3 Reading Comprehension Workbook is a reading practice book for third graders. It has 40 reading passages with questions on vocabulary, critical thinking and finding evidence in the text.\n\nProgress trackers help you see how far they've come, and the answer key makes checking work simple. Read a passage together, talk it through, and build from there.\n\n📚 Grade 3 Reading Comprehension Workbook: 40 Reading Passages with Vocabulary, Critical Thinking, Evidence-Based Questions, Progress Trackers, and Answer Key, from Bright Minds Prep\n📖 Get it: apexlitpublishinggroup.com/books/17-grade-3-reading-comprehension-workbook/\n🔗 Link in bio\n\n#BrightMindsPrep #ReadingComprehension #3rdGradeReading #ThirdGrade #ReadingPractice #ElementaryReading #Homeschool #LearningTogether #KidsWorkbook",
+   "dueAt": "2026-12-08T17:45:00-05:00",
+   "ai": false,
+   "music": "Better Days: Uplifting Deep House Anthems Vol. 1/You Got This.mp3",
+   "audio_start": 50,
+   "video_frames": {
+    "problem": "Reads it,\nbut can't\nexplain it?",
+    "why": "Understanding grows\nwith steady practice",
+    "answer_label": "START HERE",
+    "points": [
+     "40 reading passages",
+     "Vocabulary questions",
+     "Evidence-based answers"
+    ],
+    "cta": "Practice reading together"
+   },
+   "theme": {
+    "bg": "#1f3a5f",
+    "panel": "#f6c33b",
+    "fg": "#ffffff",
+    "accent": "#f6c33b",
+    "panel_fg": "#1f3a5f"
+   },
+   "imprint": "Bright Minds Prep",
+   "url": "https://raw.githubusercontent.com/rmstechdev/social-media-assets/main/apexlit/trial/2026-12-02/al-trial-w2-grade-3-reading-comprehension.mp4"
+  }
+ ],
+ "note": "Week 2 trial reels, rendered with tools/apexlit/render.py video(). No AI clips this week (no unused clips in apexlit/inbox)."
+}
