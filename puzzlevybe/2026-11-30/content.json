@@ -1,0 +1,91 @@
+{
+ "batch": "PuzzleVybe 2026-11-30 fix",
+ "brand": "puzzlevybe",
+ "sale": {
+  "label": "25% OFF · ENDS DEC 31",
+  "note": "Year-End"
+ },
+ "posts": [
+  {
+   "id": "heritage-radiance-jigsaw-puzzle",
+   "type": "identity",
+   "format": "reel",
+   "slot": "2026-12-01T19:15:00-05:00",
+   "sale": {
+    "label": "25% OFF · ENDS DEC 31",
+    "note": "Year-End sale Dec 1-31"
+   },
+   "imprint": "PuzzleVybe",
+   "imprint_label": "PUZZLEVYBE · 300 PIECES",
+   "title": "Heritage Radiance",
+   "art": "/tmp/claude-0/-home-claude/66d9264b-37d8-56d1-ba25-eba7537b7e93/scratchpad/chk/img/heritage-radiance_art.png",
+   "hands": "/tmp/claude-0/-home-claude/66d9264b-37d8-56d1-ba25-eba7537b7e93/scratchpad/chk/img/heritage-radiance_1.jpg",
+   "page": "https://puzzlevybe.com/products/heritage-radiance-jigsaw-puzzle",
+   "buy": "https://puzzlevybe.com/products/heritage-radiance-jigsaw-puzzle",
+   "price": "$26.24",
+   "price_was": "$34.99",
+   "free_shipping": true,
+   "size": "15×10.2",
+   "slide2": "Every pattern,\none piece at a time.",
+   "slide3": "Finish it, then frame it.",
+   "feed_hook": "Rooted in heritage.\nBuilt piece by piece.",
+   "video_frames": {
+    "hook": "Rooted in\nheritage,\npiece by piece.",
+    "hook_sub": "Heritage Radiance · 300 pieces",
+    "points": [
+     "300-piece puzzle",
+     "25% off through Dec 31",
+     "Free shipping"
+    ],
+    "cta": "Heritage Radiance"
+   },
+   "audio": null,
+   "audio_start": null,
+   "instagram": "Some art asks you to slow down and look closer.\n\nHeritage Radiance is a 300-piece jigsaw puzzle of a woman in profile wearing a patterned head wrap and a large silver earring, set against warm gold and brown textures. It's frameable when finished, at 15 by 10.2 inches.\n\nThe artwork celebrates culture, tradition and the stories that shape us. Build it on a quiet evening, then hang it where it reminds you of your roots. It's a thoughtful thank-you or just-because gift too.\n\n🧡 Heritage Radiance · 300 pieces · 15×10.2 frameable\n🏷️ 25% off through Dec 31\n📦 Free shipping\n🛒 Shop: puzzlevybe.com/products/heritage-radiance-jigsaw-puzzle\n🔗 Link in bio",
+   "instagram_tags": "#PuzzleVybe #HeritageRadiance #300PiecePuzzle #JigsawPuzzle #AfrocentricArt #BlackArt #CultureAndHeritage #FrameableArt #PuzzleArt #ScreenFreeTime",
+   "tiktok": "Rooted in heritage, built piece by piece. Heritage Radiance is a 300-piece puzzle of Afrocentric art, frameable when finished, and it's 25% off through Dec 31 with free shipping.",
+   "tiktok_tags": "#puzzletok #jigsawpuzzle #300piecepuzzle #blackart #cultureandheritage"
+  },
+  {
+   "id": "urban-romance-jigsaw-puzzle",
+   "type": "problem_solution",
+   "format": "carousel",
+   "slot": "2026-12-02T18:15:00-05:00",
+   "sale": {
+    "label": "25% OFF · ENDS DEC 31",
+    "note": "Year-End sale Dec 1-31"
+   },
+   "imprint": "PuzzleVybe",
+   "imprint_label": "PUZZLEVYBE · 300 PIECES",
+   "title": "Urban Romance",
+   "art": "/tmp/claude-0/-home-claude/66d9264b-37d8-56d1-ba25-eba7537b7e93/scratchpad/chk/img/urban-romance_art.png",
+   "hands": "/tmp/claude-0/-home-claude/66d9264b-37d8-56d1-ba25-eba7537b7e93/scratchpad/chk/img/urban-romance_1.jpg",
+   "table": "/tmp/claude-0/-home-claude/66d9264b-37d8-56d1-ba25-eba7537b7e93/scratchpad/chk/img/urban-romance_2.jpg",
+   "page": "https://puzzlevybe.com/products/urban-romance-jigsaw-puzzle",
+   "buy": "https://puzzlevybe.com/products/urban-romance-jigsaw-puzzle",
+   "price": "$26.24",
+   "free_shipping": true,
+   "size": "15×10.2",
+   "slide2": "Red roses,\none piece at a time.",
+   "slide3": "Finish it, then frame it.",
+   "feed_problem": "Another card for\nyour anniversary?",
+   "feed_answer": "Build Urban Romance together instead.",
+   "video_frames": {
+    "problem": "Another\ncard for your\nanniversary?",
+    "why": "Cards get read\nonce, then\nput away.",
+    "answer_label": "TRY THIS INSTEAD",
+    "points": [
+     "300-piece puzzle",
+     "Frameable keepsake",
+     "Free shipping"
+    ],
+    "cta": "Urban Romance"
+   },
+   "instagram": "Another card for your anniversary? Try something you can build together.\n\nUrban Romance is a 300-piece jigsaw puzzle of a man in the heart of the city holding a big bouquet of red roses, painted in bold oranges, yellows and blues. It's frameable when finished, at 15 by 10.2 inches.\n\nClear the table, put on some music and piece it together side by side. Once the last piece is in, frame it as a keepsake of the evening. It's a warm wedding or anniversary gift too.\n\n🌹 Urban Romance · 300 pieces · 15×10.2 frameable\n🏷️ 25% off through Dec 31\n📦 Free shipping\n🛒 Shop: puzzlevybe.com/products/urban-romance-jigsaw-puzzle\n🔗 Link in bio",
+   "instagram_tags": "#PuzzleVybe #UrbanRomance #300PiecePuzzle #JigsawPuzzle #AnniversaryGift #WeddingGift #DateNightIn #FrameableArt #PuzzleArt #BlackArt",
+   "tiktok": "Another card for your anniversary? Urban Romance is a 300-piece puzzle of a man holding red roses in the city, frameable when finished, with free shipping.",
+   "tiktok_tags": "#puzzletok #jigsawpuzzle #300piecepuzzle #anniversarygift #datenight",
+   "price_was": "$34.99"
+  }
+ ]
+}
