@@ -240,6 +240,34 @@
    "tiktok_post_id": "6b083c8a9a26fa19f04a7a65",
    "media_folder": "djbombchelle/2026-11-26",
    "created": "2026-11-26"
+  },
+  {
+   "id": "black-woman-blues",
+   "title": "Black Woman Blues",
+   "brand": "Slamdino Entertainment",
+   "page": "https://www.djbombchellemusic.com/albums/black-woman-blues",
+   "hook": "Close your eyes. Let the day fall off you.",
+   "scheduled_for": "2026-12-02T20:45:00-05:00",
+   "buffer_post_id": "6b0ed3b1f6f1d8b2076a4db7",
+   "tiktok_post_id": "6b0ed3bb4968de5e5a52676b",
+   "format": "feed image",
+   "music": null,
+   "media_folder": "djbombchelle/2026-12-01",
+   "created": "2026-12-01"
+  },
+  {
+   "id": "lo-fi-afrobeats-vol-1",
+   "title": "Lo-Fi Afrobeats Vol. 1",
+   "brand": "Resonant Theory",
+   "page": "https://www.djbombchellemusic.com/albums/lo-fi-afrobeats-vol-1",
+   "hook": "Cold outside. Warm sunset in your ears.",
+   "scheduled_for": "2026-12-06T20:45:00-05:00",
+   "buffer_post_id": "6b0ed3b10cb50d1fb7061672",
+   "tiktok_post_id": "6b0ed3bb32b756e5b3b9bb52",
+   "format": "feed image",
+   "music": null,
+   "media_folder": "djbombchelle/2026-12-01",
+   "created": "2026-12-01"
   }
  ]
 }
