@@ -1,5 +1,51 @@
 {
  "note": "Playlist/curator pitches sent by the weekly pitching task. One entry per email. Never pitch the same curator (email or outlet) again within 60 days; never contact anyone who asked not to be contacted (do_not_contact).",
  "do_not_contact": [],
- "pitches": []
+ "pitches": [
+  {
+   "date": "2026-12-01",
+   "artist": "DJ Bombchelle",
+   "status": "Sent",
+   "follow_up_date": null,
+   "song": "Dorchester Dreams",
+   "album": "Built In Boston",
+   "spotify_track": "https://open.spotify.com/track/3ZrkXUIKD0gErW5xB4xGEH",
+   "outlet": "Allston Pudding (Localz Only Mixtapes)",
+   "playlist_or_outlet_link": "https://allstonpudding.com/",
+   "email": "dillon@allstonpudding.com",
+   "source_page": "https://allstonpudding.com/about/",
+   "thread_id": "1a232f5f19a0ccc8",
+   "message_id": "1a232f5f19a0ccc8"
+  },
+  {
+   "date": "2026-12-01",
+   "artist": "DJ Bombchelle",
+   "status": "Sent",
+   "follow_up_date": null,
+   "song": "Dorchester Dreams",
+   "album": "Built In Boston",
+   "spotify_track": "https://open.spotify.com/track/3ZrkXUIKD0gErW5xB4xGEH",
+   "outlet": "WTBU Radio (Boston University) Music Directors",
+   "playlist_or_outlet_link": "https://sites.bu.edu/wtbu/",
+   "email": "wtbu.musicdirectors@gmail.com",
+   "source_page": "https://sites.bu.edu/wtbu/interact/contact-us/",
+   "thread_id": "1a232f608ec911e5",
+   "message_id": "1a232f608ec911e5"
+  },
+  {
+   "date": "2026-12-01",
+   "artist": "DJ Bombchelle",
+   "status": "Sent",
+   "follow_up_date": null,
+   "song": "New Season",
+   "album": "The Soul Lounge, Vol. 2: Neo-Soul & Jazz R&B Grooves",
+   "spotify_track": "https://open.spotify.com/track/2NG5F8zqHlyFHZVkr8tJdt",
+   "outlet": "The Blues Project",
+   "playlist_or_outlet_link": "https://thebluesproject.co/",
+   "email": "tbpmusicsubmissions@gmail.com",
+   "source_page": "https://thebluesproject.co/contact/",
+   "thread_id": "1a232f6250d96ef4",
+   "message_id": "1a232f6250d96ef4"
+  }
+ ]
 }
