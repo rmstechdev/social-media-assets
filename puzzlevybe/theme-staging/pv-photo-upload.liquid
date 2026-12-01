@@ -103,10 +103,11 @@
 {%- endif -%}
 
 {% stylesheet %}
-  .pv-upload { display: grid; gap: 10px; padding: 16px; border: 2px dashed #000; background: #f4fdfc; }
+  .pv-upload { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 16px; border: 2px dashed #000; background: #f4fdfc; box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; overflow-wrap: anywhere; }
+  .pv-upload > * { min-width: 0; max-width: 100%; }
   .pv-upload__label { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font-size: 1rem; }
   .pv-upload__label span { font-size: .875rem; color: #333; }
-  .pv-upload__input { font-size: .9375rem; max-width: 100%; }
+  .pv-upload__input { font-size: .9375rem; width: 100%; max-width: 100%; box-sizing: border-box; }
   .pv-upload__preview { display: grid; grid-template-columns: 96px 1fr; gap: 12px; align-items: center; }
   .pv-upload__preview[hidden] { display: none; }
   .pv-upload__preview img { width: 96px; height: 96px; object-fit: cover; border: 1px solid #000; }
