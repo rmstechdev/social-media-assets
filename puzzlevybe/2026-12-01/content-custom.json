@@ -1,0 +1,34 @@
+{
+ "batch": "PuzzleVybe custom photo 2026-12-01",
+ "sale": {
+  "label": "25% OFF \u00b7 ENDS DEC 31",
+  "note": "Year-End"
+ },
+ "posts": [
+  {
+   "id": "custom-photo-jigsaw-puzzle",
+   "type": "identity",
+   "imprint": "PuzzleVybe",
+   "imprint_label": "PUZZLEVYBE \u00b7 CUSTOM PHOTO",
+   "title": "Custom Photo Puzzle",
+   "art": "/tmp/claude-0/-home-claude/66d9264b-37d8-56d1-ba25-eba7537b7e93/scratchpad/custom/img/custom-art.jpg",
+   "hands": "/home/claude/social-media-assets/puzzlevybe/listings/PV-CUSTOM-PHOTO-300__2.jpg",
+   "price": "From $29.99",
+   "price_was": "$39.99",
+   "free_shipping": true,
+   "video_frames": {
+    "hook": "Your photo,\nmade into\na puzzle.",
+    "hook_sub": "300, 500 or 1000 pieces",
+    "answer_label": "PRINTED JUST FOR YOU",
+    "points": [
+     "Upload any photo",
+     "25% off through Dec 31",
+     "Free shipping"
+    ],
+    "cta": "Custom Photo Puzzle"
+   },
+   "audio": "/home/claude/music-library/Afro House Instrumentals for Work & Driving/Coastal Motion.mp3",
+   "audio_start": 159
+  }
+ ]
+}
