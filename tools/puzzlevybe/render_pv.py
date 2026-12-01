@@ -7,6 +7,7 @@ import json, os, subprocess, sys
 sys.path.insert(0, os.environ.get("RENDER_PY_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "apexlit")))
 from render import hexc, wrap, text_block, tracked, shadowed, ease, audio_args  # noqa: E402
 from PIL import Image, ImageDraw, ImageFont
+from jigsaw import Jigsaw  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 F = "/usr/share/fonts/truetype/google-fonts"
@@ -201,6 +202,18 @@ def video(p, sale, out):
         y = 180 + fr_small.height + 70
         text_block(d, (80, y), v["cta"], pf("Bold", 72), fg[:3] + (int(255 * a),), W - 160, align="center")
         y += 110
+        if p.get("price"):
+            pf2, pf3 = pf("Bold", 60), pf("Regular", 40)
+            was = f"  was {p['price_was']}" if p.get("price_was") else ""
+            tw = d.textlength(p["price"], font=pf2) + d.textlength(was, font=pf3)
+            x0 = (W - tw) / 2
+            d.text((x0, y - 6), p["price"], font=pf2, fill=acc[:3] + (int(255 * a),))
+            if was:
+                xw = x0 + d.textlength(p["price"], font=pf2)
+                d.text((xw, y + 12), was, font=pf3, fill=fg[:3] + (int(200 * a),))
+                sx = xw + d.textlength("  was ", font=pf3)
+                d.line([sx, y + 38, xw + d.textlength(was, font=pf3), y + 38], fill=fg[:3] + (int(200 * a),), width=3)
+            y += 100
         pill(d, 0, y, sale["label"], pf("Bold", 40), hexc(T["pink"])[:3] + (int(255 * a),),
              (255, 255, 255, int(255 * a)), align="center", width=W)
         y += 120
@@ -230,16 +243,35 @@ def video(p, sale, out):
     if art_top + fr_open.height > 1560:
         fr_open = framed(art, max(700, round(1040 * (1560 - art_top) / fr_open.height)))
     art_top += max(0, (1560 - art_top - fr_open.height) // 2 - 40)
-    OPEN_TOTAL = 3.2 if len(texts) == 1 else 5.4
+    OPEN_TOTAL = 3.6 if len(texts) == 1 else 5.4
+    # The opener finishes the puzzle on screen: most pieces are in from frame 0 (the art reads at
+    # once), and the rest fly up from the table and snap into place.
+    INSET = 32  # framed(): mat 26 + edge 6
+    js = Jigsaw(fit_w(art, fr_open.width - 2 * INSET), missing=0.34)
+    fr_blank = fr_open.copy()
+    J0, J1 = 0.15, OPEN_TOTAL - 0.45
 
     def seg_open(text, sub, t_off):
         def seg(s):
             im, d = base()
             T = t_off + s
             d.rectangle([0, art_top + int(fr_open.height * 0.45), W, H], fill=hexc(T_PANEL))
-            z = 1.0 + 0.05 * (T / OPEN_TOTAL)
-            fr = fr_open.resize((round(fr_open.width * z), round(fr_open.height * z)), Image.BILINEAR)
-            shadowed(im, fr, ((W - fr.width) // 2, art_top - (fr.height - fr_open.height) // 2), radius=30)
+            board, flying = js.board(T, J0, J1)
+            fr = fr_blank.copy()
+            fr.paste(board, (INSET, INSET))
+            # small settle when the last piece lands
+            k = (T - J1) / 0.35
+            z = 1.0 + (0.025 * (1 - abs(2 * k - 1)) if 0 <= k <= 1 else 0)
+            if z != 1.0:
+                fr = fr.resize((round(fr.width * z), round(fr.height * z)), Image.BILINEAR)
+            fx, fy = (W - fr.width) // 2, art_top - (fr.height - fr_open.height) // 2
+            shadowed(im, fr, (fx, fy), radius=30)
+            for pc, (px, py) in flying:
+                sh = Image.new("RGBA", pc.size, (0, 0, 0, 0))
+                sh.putalpha(pc.getchannel("A").point(lambda a: a * 0.45))
+                im.alpha_composite(sh, (fx + INSET + px + 8, fy + INSET + py + 14))
+                im.alpha_composite(pc, (fx + INSET + px, fy + INSET + py))
+            d = ImageDraw.Draw(im)
             tracked(d, (0, TOP), p["imprint_label"], pf("Medium", 30), hexc(T_TEAL), track=6, align="center",
                     width=W)
             y = text_block(d, (70, TOP + 56), text, of, fg, W - 140, align="center", spacing=1.1)
@@ -252,7 +284,7 @@ def video(p, sale, out):
         segs = [(3.2, seg_open(v["problem"], None, 0.0)), (2.2, seg_open(v["why"], None, 3.2)),
                 (3.0, lambda s: seg_hands(s, 3.0)), (3.0, seg_art), (3.0, seg_cta)]
     else:
-        segs = [(3.2, seg_open(v["hook"], v.get("hook_sub"), 0.0)), (3.0, lambda s: seg_hands(s, 3.0)),
+        segs = [(OPEN_TOTAL, seg_open(v["hook"], v.get("hook_sub"), 0.0)), (3.0, lambda s: seg_hands(s, 3.0)),
                 (3.0, seg_art), (3.0, seg_cta)]
     XF = 0.4
     starts, t0 = [], 0.0
