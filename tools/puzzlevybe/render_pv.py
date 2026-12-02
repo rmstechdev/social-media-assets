@@ -217,7 +217,7 @@ def video(p, sale, out):
         pill(d, 0, y, sale["label"], pf("Bold", 40), hexc(T["pink"])[:3] + (int(255 * a),),
              (255, 255, 255, int(255 * a)), align="center", width=W)
         y += 120
-        pill(d, 0, y, "Link in bio", pf("Bold", 44), acc[:3] + (int(255 * a),), bg[:3] + (int(255 * a),),
+        pill(d, 0, y, p.get("cta_button", "Link in bio"), pf("Bold", 44), acc[:3] + (int(255 * a),), bg[:3] + (int(255 * a),),
              pad=(44, 18), align="center", width=W)
         wordmark(d, 0, y + 150, 46, fg[:3] + (int(255 * a),), align="center", width=W,
                  text=p.get("site_label_video", "puzzlevybe.com"))
