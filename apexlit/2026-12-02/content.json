@@ -1,0 +1,53 @@
+{
+  "batch": "ApexLit 2026-12-02",
+  "posts": [
+    {
+      "id": "protect-home-from-scammers",
+      "type": "problem_solution",
+      "slot": "2026-12-03T09:15:00-05:00",
+      "imprint": "ApexLit Publishing",
+      "imprint_label": "APEXLIT PUBLISHING",
+      "title": "Protect Your Home From Scammers",
+      "cover": "covers/home-scammers.png",
+      "page": "https://www.apexlitpublishinggroup.com/books/83-protect-your-home-from-scammers/",
+      "buy": "https://www.amazon.com/dp/B0HPRZ3DBV",
+      "theme": {"bg": "#36060d", "panel": "#7a101d", "fg": "#fbfaf8", "accent": "#e8b4a0"},
+      "feed_problem": "A paper to sign\non your home?",
+      "feed_answer": "Know the questions to ask before you sign",
+      "video_frames": {
+        "problem": "A paper to\nsign on\nyour home?",
+        "why": "Ask the right\nquestions first",
+        "answer_label": "THE GUIDE",
+        "points": ["Warning-sign checklists", "Questions to ask", "Home protection plan"],
+        "cta": "Find it at the link in bio"
+      },
+      "instagram": "Someone wants a signature on a document about your home. Before you sign, it helps to know what to ask.\n\nProtect Your Home From Scammers is a practical guide for homeowners, retirees and families who want to recognize property scams and make informed decisions about their homes. It explains deed fraud, foreclosure rescue schemes, predatory offers and financial exploitation in plain language.\n\nInside are warning-sign checklists, questions to ask before signing property documents, guidance for helping an aging parent, and a personal home protection plan you can fill in.\n\n🏡 Protect Your Home From Scammers: A Practical Guide to Preventing Deed Fraud, Property Theft, Foreclosure Scams, and Financial Exploitation, from ApexLit Publishing\n📖 Get it: apexlitpublishinggroup.com/books/83-protect-your-home-from-scammers/\n🔗 Link in bio",
+      "instagram_tags": "#ApexLitPublishing #Homeowners #ScamAwareness #DeedFraud #HomeProtection #Retirees #AgingParents #FamilyFinances #FinancialLiteracy",
+      "tiktok": "Before you sign anything about your home, know what to ask. Protect Your Home From Scammers is a plain-language guide to deed fraud, foreclosure rescue schemes and predatory offers, with checklists and a home protection plan.",
+      "tiktok_tags": "#homeowner #scamawareness #moneytok #caregiver #financetok"
+    },
+    {
+      "id": "love-laughter-and-color",
+      "type": "identity",
+      "slot": "2026-12-05T12:15:00-05:00",
+      "imprint": "Cocoa Butter Books",
+      "imprint_label": "COCOA BUTTER BOOKS",
+      "title": "Love, Laughter, and Color",
+      "cover": "covers/love-laughter.png",
+      "page": "https://www.apexlitpublishinggroup.com/books/35-love-laughter-and-color/",
+      "buy": "https://www.amazon.com/dp/B0C2SG4RY3",
+      "theme": {"bg": "#3b2218", "panel": "#8a5a3c", "fg": "#fbf3ea", "accent": "#f0c9a0"},
+      "feed_hook": "Black family love,\nready for your color",
+      "video_frames": {
+        "hook": "Black family\nlove, in\nyour colors",
+        "hook_sub": "An adult coloring book",
+        "points": ["Black family life", "Love and connection", "Print or printable PDF"],
+        "cta": "Find it at the link in bio"
+      },
+      "instagram": "Black family love, ready for your colors.\n\nLove, Laughter, and Color is an adult coloring book celebrating Black family life and love. It's for grown-ups who want their creative time to feel like connection, and it's Book 1 in the Black Family Coloring Books series from Cocoa Butter Books.\n\nPick it up in print, or as a printable PDF download. Pour something warm, set out the pencils and make it a family afternoon.\n\n🎨 Love, Laughter, and Color: Black Family Adult Coloring Book, Celebrating Black Love (Black Family Coloring Books, Book 1), from Cocoa Butter Books\n📖 Get it: apexlitpublishinggroup.com/books/35-love-laughter-and-color/\n🔗 Link in bio",
+      "instagram_tags": "#CocoaButterBooks #BlackLove #BlackFamily #AdultColoring #ColoringBook #BlackArt #FamilyTime #ColoringForAdults #Unwind",
+      "tiktok": "Black family love, ready for your colors. Love, Laughter, and Color is an adult coloring book from Cocoa Butter Books celebrating Black family life and love.",
+      "tiktok_tags": "#adultcoloring #blacklove #coloringbook #blackfamily #booktok"
+    }
+  ]
+}
