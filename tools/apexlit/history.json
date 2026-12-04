@@ -228,6 +228,32 @@
       "tiktok_post_id": "6b10203928af864e7cf2cc82",
       "media_folder": "apexlit/2026-12-02",
       "created": "2026-12-02"
+    },
+    {
+      "id": "blockchain-basics-it-pros",
+      "imprint": "TechVerse Technology Books",
+      "page": "https://www.apexlitpublishinggroup.com/books/77-a-quick-guide-to-understanding-blockchain-basics-for-it-professionals/",
+      "type": "problem_solution",
+      "format": "reel",
+      "music": null,
+      "scheduled_for": "2026-12-07T12:15:00-05:00",
+      "buffer_post_id": "6b12c33960279ccfc2a2d547",
+      "tiktok_post_id": "6b12c34452f78f3bb225104b",
+      "media_folder": "apexlit/2026-12-04",
+      "created": "2026-12-04"
+    },
+    {
+      "id": "math-logic-puzzles-grade-7",
+      "imprint": "Bright Minds Prep",
+      "page": "https://www.apexlitpublishinggroup.com/books/19-math-logic-puzzles-for-7th-grade/",
+      "type": "problem_solution",
+      "format": "reel",
+      "music": null,
+      "scheduled_for": "2026-12-09T12:15:00-05:00",
+      "buffer_post_id": "6b12c344b8335b08b4051e4a",
+      "tiktok_post_id": "6b12c34560279ccfc2a2da3c",
+      "media_folder": "apexlit/2026-12-04",
+      "created": "2026-12-04"
     }
   ]
 }
