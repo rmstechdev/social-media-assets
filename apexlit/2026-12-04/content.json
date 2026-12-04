@@ -1,0 +1,52 @@
+{"batch": "ApexLit 2026-12-04", "posts": [
+{
+ "id": "blockchain-basics-it-pros",
+ "type": "problem_solution",
+ "slot": "2026-12-07T12:15:00-05:00",
+ "imprint": "TechVerse Technology Books",
+ "imprint_label": "TECHVERSE TECHNOLOGY BOOKS",
+ "title": "A Quick Guide to Understanding Blockchain Basics for IT Professionals",
+ "cover": "covers/blockchain.png",
+ "page": "https://www.apexlitpublishinggroup.com/books/77-a-quick-guide-to-understanding-blockchain-basics-for-it-professionals/",
+ "buy": "https://www.amazon.com/dp/B09FSGXQMM",
+ "theme": {"bg":"#0a1730","panel":"#16305c","fg":"#ffffff","accent":"#f5c242"},
+ "feed_problem": "Blockchain comes up.\nYou nod along.",
+ "feed_answer": "A quick guide to blockchain basics for IT pros",
+ "video_frames": {
+  "problem": "Blockchain\nstill a blur?",
+  "why": "Get the basics down\nin a quick read",
+  "answer_label": "START HERE",
+  "points": ["Blockchain basics", "Quick guide format", "Made for IT pros"],
+  "cta": "Find it at the link in bio"
+ },
+ "instagram": "Blockchain comes up in a meeting and everyone nods along. If you would rather actually understand the basics, start here.\n\nA Quick Guide to Understanding Blockchain Basics for IT Professionals is a short guide for IT professionals who are getting acquainted with blockchain technology.\n\nIt is a starting point, written in a quick guide format, so you can get the fundamentals down without setting aside a whole weekend.\n\n💻 A Quick Guide to Understanding Blockchain Basics for IT Professionals, from TechVerse Technology Books\n📖 Get it: apexlitpublishinggroup.com/books/77-a-quick-guide-to-understanding-blockchain-basics-for-it-professionals/\n🔗 Link in bio",
+ "instagram_tags": "#TechVerseBooks #Blockchain #BlockchainBasics #ITProfessionals #TechCareers #TechBooks #LearnTech #CareerGrowth #ITCareers",
+ "tiktok": "Blockchain comes up and you just nod along? A Quick Guide to Understanding Blockchain Basics for IT Professionals is a quick starting point for getting the fundamentals down.",
+ "tiktok_tags": "#techtok #blockchain #itprofessional #careertok #booktok"
+},
+{
+ "id": "math-logic-puzzles-grade-7",
+ "type": "problem_solution",
+ "slot": "2026-12-09T12:15:00-05:00",
+ "imprint": "Bright Minds Prep",
+ "imprint_label": "BRIGHT MINDS PREP",
+ "title": "Math Logic Puzzles for 7th Grade",
+ "cover": "covers/bright-minds-19.png",
+ "page": "https://www.apexlitpublishinggroup.com/books/19-math-logic-puzzles-for-7th-grade/",
+ "buy": "https://www.amazon.com/dp/B0H93MDPPZ",
+ "theme": {"bg":"#1f3a5f","panel":"#f6c33b","fg":"#ffffff","accent":"#f6c33b","panel_fg":"#1f3a5f"},
+ "feed_problem": "Math practice\nfeeling stale?",
+ "feed_answer": "100+ logic puzzles and brain teasers for 7th grade",
+ "video_frames": {
+  "problem": "Math practice\nfeeling like\na chore?",
+  "why": "Puzzles make kids\nthink, not just drill",
+  "answer_label": "TRY THIS",
+  "points": ["100+ brain teasers", "Logic puzzles", "Number challenges"],
+  "cta": "Puzzle it out together"
+ },
+ "instagram": "When math practice starts to feel like the same worksheet over and over, a puzzle can bring the thinking back.\n\nMath Logic Puzzles for 7th Grade is a math puzzle book for seventh graders who want a different way to practice mathematical thinking. It has more than 100 brain teasers, logic puzzles and number challenges.\n\nWork through a few after school, on a quiet weekend, or side by side as a family challenge. It comes in print and as a printable PDF download.\n\n🧩 Math Logic Puzzles for 7th Grade: 100+ Brain Teasers, Logic Puzzles & Number Challenges, from Bright Minds Prep\n📖 Get it: apexlitpublishinggroup.com/books/19-math-logic-puzzles-for-7th-grade/\n🔗 Link in bio",
+ "instagram_tags": "#BrightMindsPrep #7thGradeMath #MathPuzzles #LogicPuzzles #BrainTeasers #MiddleSchoolMath #Homeschool #LearningTogether #MathPractice",
+ "tiktok": "Math practice feeling like a chore? Math Logic Puzzles for 7th Grade has 100+ brain teasers, logic puzzles and number challenges for a different way to practice.",
+ "tiktok_tags": "#momtok #teachertok #homeschool #mathpuzzles #7thgrade"
+}
+]}
