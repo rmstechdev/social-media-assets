@@ -1,0 +1,116 @@
+{
+ "batch": "PuzzleVybe 2026-12-05",
+ "brand": "puzzlevybe",
+ "sale": {
+  "label": "25% OFF · ENDS DEC 31",
+  "note": "Year-End sale Dec 1-31"
+ },
+ "posts": [
+  {
+   "id": "coral-reef-voyage-jigsaw-puzzle",
+   "type": "problem_solution",
+   "format": "reel",
+   "slot": "2026-12-06T19:15:00-05:00",
+   "imprint": "PuzzleVybe",
+   "imprint_label": "PUZZLEVYBE · 1000 PIECES",
+   "title": "Coral Reef Voyage",
+   "art": "/tmp/claude-0/-home-claude-social-media-assets/6e46344f-31e9-5464-9eed-0f0fa607c34e/scratchpad/img/coral-reef-voyage-jigsaw-puzzle_art.png",
+   "page": "https://puzzlevybe.com/products/coral-reef-voyage-jigsaw-puzzle",
+   "buy": "https://puzzlevybe.com/products/coral-reef-voyage-jigsaw-puzzle",
+   "price": "$41.24",
+   "price_was": "$54.99",
+   "free_shipping": false,
+   "size": "29.5×19.7",
+   "table": "/tmp/claude-0/-home-claude-social-media-assets/6e46344f-31e9-5464-9eed-0f0fa607c34e/scratchpad/img/coral-reef-voyage-jigsaw-puzzle_2.jpg",
+   "slide2": "Reef and sea,\none piece at a time.",
+   "slide3": "Finish it, then frame it.",
+   "feed_problem": "Sunday night and\nstill scrolling?",
+   "feed_answer": "Swim into a coral reef instead.",
+   "video_frames": {
+    "problem": "Sunday night\nand still\nscrolling?",
+    "why": "Give your eyes\nsomething\ncalmer.",
+    "answer_label": "TRY THIS INSTEAD",
+    "points": [
+     "1000-piece puzzle",
+     "29.5×19.7 frameable",
+     "25% off through Dec 31"
+    ],
+    "cta": "Coral Reef Voyage"
+   },
+   "instagram": "Sunday night and still scrolling? Trade the screen for a slow swim over the reef.\n\nA 1000-piece jigsaw puzzle of a sea turtle gliding over a colorful coral reef with two dolphins, a spotted ray and bright tropical fish, frameable when finished.\n\nEvery corner holds another creature to find, so it's a good one for experienced puzzlers who like to take their time. It makes a thoughtful gift for divers, beach lovers or a new home.\n\n🐢 Coral Reef Voyage · 1000 pieces · 29.5×19.7 frameable\n🏷️ 25% off through Dec 31\n➕ Buy 2 or more, save an extra 10%\n🛒 Shop: puzzlevybe.com/products/coral-reef-voyage-jigsaw-puzzle\n🔗 Link in bio",
+   "instagram_tags": "#PuzzleVybe #CoralReefVoyage #1000PiecePuzzle #JigsawPuzzle #OceanArt #SeaTurtle #OceanLovers #FrameableArt #PuzzleArt #ScreenFreeTime",
+   "tiktok": "Sunday night and still scrolling? Coral Reef Voyage is a 1000-piece puzzle of a sea turtle and dolphins over a colorful reef, frameable when finished and 25% off through Dec 31. Shop at puzzlevybe.com, link in bio.",
+   "tiktok_tags": "#puzzlevybe #jigsawpuzzle #puzzletok #1000piecepuzzle #seaturtle"
+  },
+  {
+   "id": "after-the-game-jigsaw-puzzle",
+   "type": "identity",
+   "format": "reel",
+   "slot": "2026-12-08T19:15:00-05:00",
+   "imprint": "PuzzleVybe",
+   "imprint_label": "PUZZLEVYBE · 500 PIECES",
+   "title": "After the Game",
+   "art": "/tmp/claude-0/-home-claude-social-media-assets/6e46344f-31e9-5464-9eed-0f0fa607c34e/scratchpad/img/after-the-game-jigsaw-puzzle_art.png",
+   "page": "https://puzzlevybe.com/products/after-the-game-jigsaw-puzzle",
+   "buy": "https://puzzlevybe.com/products/after-the-game-jigsaw-puzzle",
+   "price": "$33.74",
+   "price_was": "$44.99",
+   "free_shipping": false,
+   "size": "20.5×15",
+   "table": "/tmp/claude-0/-home-claude-social-media-assets/6e46344f-31e9-5464-9eed-0f0fa607c34e/scratchpad/img/after-the-game-jigsaw-puzzle_2.jpg",
+   "slide2": "Court lights on,\none piece at a time.",
+   "slide3": "Finish it, then frame it.",
+   "feed_hook": "For the ones who\nlive for the court.",
+   "video_frames": {
+    "hook": "For the ones\nwho live for\nthe court.",
+    "hook_sub": "After the Game · 500 pieces",
+    "points": [
+     "500-piece puzzle",
+     "Bold anime style",
+     "25% off through Dec 31"
+    ],
+    "cta": "After the Game"
+   },
+   "instagram": "For the ones who live for the court.\n\nA 500-piece jigsaw puzzle of a young basketball player catching his breath on a courtside bench, drawn in a bold anime style and frameable when finished.\n\nTowel on his shoulder, one hand on the ball, court lights on against the city skyline. Build it on a quiet evening, or give it to a hooper, a sneakerhead or a graduate who loves the game.\n\n🏀 After the Game · 500 pieces · 20.5×15 frameable\n🏷️ 25% off through Dec 31\n➕ Buy 2 or more, save an extra 10%\n🛒 Shop: puzzlevybe.com/products/after-the-game-jigsaw-puzzle\n🔗 Link in bio",
+   "instagram_tags": "#PuzzleVybe #AfterTheGame #500PiecePuzzle #JigsawPuzzle #BlackArt #AnimeArt #BasketballArt #Streetball #FrameableArt #PuzzleArt",
+   "tiktok": "For the ones who live for the court. After the Game is a 500-piece puzzle of a young baller resting on the bench, in a bold anime style, 25% off through Dec 31. Shop at puzzlevybe.com, link in bio.",
+   "tiktok_tags": "#puzzlevybe #jigsawpuzzle #puzzletok #500piecepuzzle #basketball"
+  },
+  {
+   "id": "majestic-mountain-serenity-jigsaw-puzzle",
+   "type": "problem_solution",
+   "format": "reel",
+   "slot": "2026-12-09T18:15:00-05:00",
+   "imprint": "PuzzleVybe",
+   "imprint_label": "PUZZLEVYBE · 300 PIECES",
+   "title": "Majestic Mountain Serenity",
+   "art": "/tmp/claude-0/-home-claude-social-media-assets/6e46344f-31e9-5464-9eed-0f0fa607c34e/scratchpad/img/majestic-mountain-serenity-jigsaw-puzzle_art.png",
+   "page": "https://puzzlevybe.com/products/majestic-mountain-serenity-jigsaw-puzzle",
+   "buy": "https://puzzlevybe.com/products/majestic-mountain-serenity-jigsaw-puzzle",
+   "price": "$26.24",
+   "price_was": "$34.99",
+   "free_shipping": false,
+   "size": "15×10.2",
+   "hands": "/tmp/claude-0/-home-claude-social-media-assets/6e46344f-31e9-5464-9eed-0f0fa607c34e/scratchpad/img/majestic_hands.jpg",
+   "slide2": "Peaks and pines,\none piece at a time.",
+   "slide3": "Finish it, then frame it.",
+   "feed_problem": "Need a thank-you\nbeyond a card?",
+   "feed_answer": "Give a quiet mountain valley.",
+   "video_frames": {
+    "problem": "A thank-you\nbigger than\na card?",
+    "why": "Give them a\nquiet evening\nto enjoy.",
+    "answer_label": "TRY THIS INSTEAD",
+    "points": [
+     "300-piece puzzle",
+     "15×10.2 frameable",
+     "25% off through Dec 31"
+    ],
+    "cta": "Majestic Mountain Serenity"
+   },
+   "instagram": "Looking for a thank-you that lasts longer than a card? Give someone a quiet mountain valley.\n\nA 300-piece jigsaw puzzle of snow-capped peaks above a green valley, with a clear stream, tall evergreens and golden autumn color, frameable when finished.\n\nIt's an easy one to start after dinner and unwind with. It suits a retirement, a new home or a just-because gift for someone who loves the outdoors.\n\n🏔️ Majestic Mountain Serenity · 300 pieces · 15×10.2 frameable\n🏷️ 25% off through Dec 31\n➕ Buy 2 or more, save an extra 10%\n🛒 Shop: puzzlevybe.com/products/majestic-mountain-serenity-jigsaw-puzzle\n🔗 Link in bio",
+   "instagram_tags": "#PuzzleVybe #MajesticMountainSerenity #300PiecePuzzle #JigsawPuzzle #MountainArt #LandscapeArt #FrameableArt #PuzzleArt #ThankYouGift #Unwind",
+   "tiktok": "A thank-you bigger than a card? Majestic Mountain Serenity is a 300-piece puzzle of snowy peaks and a mountain stream, frameable when finished and 25% off through Dec 31. Shop at puzzlevybe.com, link in bio.",
+   "tiktok_tags": "#puzzlevybe #jigsawpuzzle #puzzletok #300piecepuzzle #mountains"
+  }
+ ]
+}
