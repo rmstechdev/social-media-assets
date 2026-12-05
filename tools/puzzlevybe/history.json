@@ -233,6 +233,48 @@
    "media_folder": "puzzlevybe/2026-12-01",
    "created": "2026-12-01T13:40:00-05:00",
    "note": "One-off promo of the custom photo puzzle, scheduled by hand on Dec 1"
+  },
+  {
+   "id": "coral-reef-voyage-jigsaw-puzzle",
+   "title": "Coral Reef Voyage",
+   "page": "https://puzzlevybe.com/products/coral-reef-voyage-jigsaw-puzzle",
+   "type": "problem_solution",
+   "format": "reel",
+   "pieces": 1000,
+   "music": null,
+   "scheduled_for": "2026-12-06T19:15:00-05:00",
+   "buffer_post_id": "6b14143cad82c0e4501dd830",
+   "tiktok_post_id": "6b14143cad82c0e4501dd87a",
+   "media_folder": "puzzlevybe/2026-12-05",
+   "created": "2026-12-05T08:40:00-05:00"
+  },
+  {
+   "id": "after-the-game-jigsaw-puzzle",
+   "title": "After the Game",
+   "page": "https://puzzlevybe.com/products/after-the-game-jigsaw-puzzle",
+   "type": "identity",
+   "format": "reel",
+   "pieces": 500,
+   "music": null,
+   "scheduled_for": "2026-12-08T19:15:00-05:00",
+   "buffer_post_id": "6b14143dad82c0e4501dd8cf",
+   "tiktok_post_id": "6b14143e2a341611cd5f3307",
+   "media_folder": "puzzlevybe/2026-12-05",
+   "created": "2026-12-05T08:40:00-05:00"
+  },
+  {
+   "id": "majestic-mountain-serenity-jigsaw-puzzle",
+   "title": "Majestic Mountain Serenity",
+   "page": "https://puzzlevybe.com/products/majestic-mountain-serenity-jigsaw-puzzle",
+   "type": "problem_solution",
+   "format": "reel",
+   "pieces": 300,
+   "music": null,
+   "scheduled_for": "2026-12-09T18:15:00-05:00",
+   "buffer_post_id": "6b14143ea0f36ef161df918e",
+   "tiktok_post_id": "6b14143fb72dcf877c365fc4",
+   "media_folder": "puzzlevybe/2026-12-05",
+   "created": "2026-12-05T08:40:00-05:00"
   }
  ]
 }
