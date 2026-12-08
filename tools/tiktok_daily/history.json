@@ -1,0 +1,43 @@
+{
+ "posts": [
+  {
+   "brand": "apexlit",
+   "date": "2026-12-08",
+   "slot": "2026-12-08T18:15:00-05:00",
+   "id": "layoff-survival-workbook",
+   "title": "The Layoff Survival Workbook",
+   "hook": "Laid off? Start with the money.",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Cracked Vinyl Reverie (1).mp3",
+   "audio_source": "apexlit/trial/2026-11-26/al-trial-test-prep-math-4-5.mp4",
+   "buffer_post_id": "6b177896fefd84487b39fc39",
+   "media_folder": "tiktok_daily/2026-12-08",
+   "created": "2026-12-07"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-08",
+   "slot": "2026-12-08T12:45:00-05:00",
+   "id": "market-day-harvest-jigsaw-puzzle",
+   "title": "Market Day Harvest",
+   "hook": "How many veggies can you name?",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Study Flow.mp3",
+   "audio_source": "puzzlevybe/2026-12-01/heritage-radiance-jigsaw-puzzle-reel.mp4",
+   "buffer_post_id": "6b1778978f7a00e624ecd86c",
+   "media_folder": "tiktok_daily/2026-12-08",
+   "created": "2026-12-07"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-08",
+   "slot": "2026-12-08T17:15:00-05:00",
+   "id": "built-in-boston",
+   "title": "Built In Boston",
+   "hook": "Turn it up before your stop.",
+   "music": "Built In Boston/Boston Born and Raised.mp3",
+   "audio_source": "djbombchelle/trial/2026-11-26/dj-trial-08.mp4",
+   "buffer_post_id": "6b1778982b7208a7613fbbcd",
+   "media_folder": "tiktok_daily/2026-12-08",
+   "created": "2026-12-07"
+  }
+ ]
+}
