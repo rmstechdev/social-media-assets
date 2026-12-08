@@ -5,8 +5,8 @@
   {
    "date": "2026-12-01",
    "artist": "DJ Bombchelle",
-   "status": "Sent",
-   "follow_up_date": null,
+   "status": "Followed up",
+   "follow_up_date": "2026-12-08",
    "song": "Dorchester Dreams",
    "album": "Built In Boston",
    "spotify_track": "https://open.spotify.com/track/3ZrkXUIKD0gErW5xB4xGEH",
@@ -15,13 +15,14 @@
    "email": "dillon@allstonpudding.com",
    "source_page": "https://allstonpudding.com/about/",
    "thread_id": "1a232f5f19a0ccc8",
-   "message_id": "1a232f5f19a0ccc8"
+   "message_id": "1a232f5f19a0ccc8",
+   "follow_up_message_id": "1a256f3bf74207b5"
   },
   {
    "date": "2026-12-01",
    "artist": "DJ Bombchelle",
-   "status": "Sent",
-   "follow_up_date": null,
+   "status": "Followed up",
+   "follow_up_date": "2026-12-08",
    "song": "Dorchester Dreams",
    "album": "Built In Boston",
    "spotify_track": "https://open.spotify.com/track/3ZrkXUIKD0gErW5xB4xGEH",
@@ -30,7 +31,8 @@
    "email": "wtbu.musicdirectors@gmail.com",
    "source_page": "https://sites.bu.edu/wtbu/interact/contact-us/",
    "thread_id": "1a232f608ec911e5",
-   "message_id": "1a232f608ec911e5"
+   "message_id": "1a232f608ec911e5",
+   "follow_up_message_id": "1a256f3d1f589b8c"
   },
   {
    "date": "2026-12-01",
@@ -45,7 +47,9 @@
    "email": "tbpmusicsubmissions@gmail.com",
    "source_page": "https://thebluesproject.co/contact/",
    "thread_id": "1a232f6250d96ef4",
-   "message_id": "1a232f6250d96ef4"
+   "message_id": "1a232f6250d96ef4",
+   "notes": "Auto-reply 2026-12-01 (thread 1a232f6343a2b8cc): they listen to all submissions but only respond if selected (features go on 'On The Wave' / 'New R&B from the Underground'). No follow-up sent, per their note.",
+   "follow_up_skipped": true
   }
  ]
 }
