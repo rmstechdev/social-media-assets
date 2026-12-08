@@ -1,0 +1,44 @@
+{
+ "batch": "PuzzleVybe 2026-12-08",
+ "brand": "puzzlevybe",
+ "sale": {
+  "label": "25% OFF · ENDS DEC 31",
+  "note": "Year-End sale Dec 1-31"
+ },
+ "posts": [
+  {
+   "id": "fresh-fade-day-jigsaw-puzzle",
+   "type": "identity",
+   "format": "reel",
+   "slot": "2026-12-10T19:15:00-05:00",
+   "imprint": "PuzzleVybe",
+   "imprint_label": "PUZZLEVYBE · 500 PIECES",
+   "title": "Fresh Fade Day",
+   "art": "/tmp/claude-0/-home-claude-social-media-assets/f8139710-caf5-511c-bb4a-08338012736e/scratchpad/img/fresh-fade-day-jigsaw-puzzle_art.png",
+   "table": "/tmp/claude-0/-home-claude-social-media-assets/f8139710-caf5-511c-bb4a-08338012736e/scratchpad/img/fresh-fade-day-jigsaw-puzzle_2.jpg",
+   "page": "https://puzzlevybe.com/products/fresh-fade-day-jigsaw-puzzle",
+   "buy": "https://puzzlevybe.com/products/fresh-fade-day-jigsaw-puzzle",
+   "price": "$33.74",
+   "price_was": "$44.99",
+   "free_shipping": false,
+   "size": "20.5×15",
+   "slide2": "A steady hand,\none piece at a time.",
+   "slide3": "Finish it, then frame it.",
+   "feed_hook": "Remember your first\ngreat cut?",
+   "video_frames": {
+    "hook": "Remember\nyour first\ngreat cut?",
+    "hook_sub": "Fresh Fade Day · 500 pieces",
+    "points": [
+     "500-piece puzzle",
+     "20.5×15 frameable",
+     "25% off through Dec 31"
+    ],
+    "cta": "Fresh Fade Day"
+   },
+   "instagram": "Remember your first great cut?\n\nA 500-piece jigsaw puzzle of a barber lining up a young boy's fade while a proud father figure looks on, frameable when finished.\n\nThe silver beard, the royal blue cape, that big smile in the chair. Build it together at home, or give it as a thank-you to the barber or stylist who always gets it right.\n\n💈 Fresh Fade Day · 500 pieces · 20.5×15 frameable\n🏷️ 25% off through Dec 31\n➕ Buy 2 or more, save an extra 10%\n🛒 Shop: puzzlevybe.com/products/fresh-fade-day-jigsaw-puzzle\n🔗 Link in bio",
+   "instagram_tags": "#PuzzleVybe #FreshFadeDay #500PiecePuzzle #JigsawPuzzle #BlackArt #BarberArt #BarbershopCulture #FatherAndSon #FrameableArt #PuzzleArt",
+   "tiktok": "Remember your first great cut? Fresh Fade Day is a 500-piece puzzle of a barber lining up a young boy's fade, frameable when finished and 25% off through Dec 31. Shop at puzzlevybe.com, link in bio.",
+   "tiktok_tags": "#puzzlevybe #jigsawpuzzle #puzzletok #500piecepuzzle #barbershop"
+  }
+ ]
+}
