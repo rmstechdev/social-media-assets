@@ -275,6 +275,20 @@
    "tiktok_post_id": "6b14143fb72dcf877c365fc4",
    "media_folder": "puzzlevybe/2026-12-05",
    "created": "2026-12-05T08:40:00-05:00"
+  },
+  {
+   "id": "fresh-fade-day-jigsaw-puzzle",
+   "title": "Fresh Fade Day",
+   "page": "https://puzzlevybe.com/products/fresh-fade-day-jigsaw-puzzle",
+   "type": "identity",
+   "format": "reel",
+   "pieces": 500,
+   "music": null,
+   "scheduled_for": "2026-12-10T19:15:00-05:00",
+   "buffer_post_id": "6b18080bbc4f14d806628c4a",
+   "tiktok_post_id": "6b18080e37d5e8c5125e4cf8",
+   "media_folder": "puzzlevybe/2026-12-08",
+   "created": "2026-12-08"
   }
  ]
 }
