@@ -38,6 +38,45 @@
    "buffer_post_id": "6b1778982b7208a7613fbbcd",
    "media_folder": "tiktok_daily/2026-12-08",
    "created": "2026-12-07"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-09",
+   "slot": "2026-12-09T18:15:00-05:00",
+   "id": "skilled-trades-after-40",
+   "title": "Skilled Trades After 40",
+   "hook": "Could you live on apprentice pay?",
+   "music": "Afro House Instrumentals for Work & Driving/Coastal Motion.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-protect-home-from-scammers.mp4",
+   "buffer_post_id": "6b18ca3f94ff62185636d4dd",
+   "media_folder": "tiktok_daily/2026-12-09",
+   "created": "2026-12-08"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-09",
+   "slot": "2026-12-09T12:45:00-05:00",
+   "id": "sunset-meadow-ponies-jigsaw-puzzle",
+   "title": "Sunset Meadow Ponies",
+   "hook": "Sky or ponies first?",
+   "music": "Afro House Instrumentals for Work & Driving/Ocean Road.mp3",
+   "audio_source": "puzzlevybe/2026-12-01/urban-romance-jigsaw-puzzle-reel.mp4",
+   "buffer_post_id": "6b18ca45e1411cd0876fcf30",
+   "media_folder": "tiktok_daily/2026-12-09",
+   "created": "2026-12-08"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-09",
+   "slot": "2026-12-09T17:15:00-05:00",
+   "id": "better-days-uplifting-deep-house-anthems-vol-1",
+   "title": "Better Days: Uplifting Deep House Anthems Vol. 1",
+   "hook": "Last set. Don't quit now.",
+   "music": "Better Days: Uplifting Deep House Anthems Vol. 1/Keep On Rising.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-layoff-survival-workbook.mp4",
+   "buffer_post_id": "6b18ca4694ff62185636d788",
+   "media_folder": "tiktok_daily/2026-12-09",
+   "created": "2026-12-08"
   }
  ]
 }
