@@ -1,0 +1,50 @@
+{"batch": "ApexLit 2026-12-09", "posts": [
+{
+ "id": "layoff-survival-workbook",
+ "type": "problem_solution",
+ "slot": "2026-12-10T12:15:00-05:00",
+ "imprint": "ApexLit Publishing",
+ "imprint_label": "APEXLIT PUBLISHING",
+ "title": "The Layoff Survival Workbook",
+ "cover": "covers/layoff.png",
+ "page": "https://www.apexlitpublishinggroup.com/books/9-the-layoff-survival-workbook/",
+ "buy": "https://www.amazon.com/dp/B0H8X2FKBY",
+ "theme": {"bg":"#36060d","panel":"#7a101d","fg":"#fbfaf8","accent":"#e8b4a0"},
+ "feed_problem": "Laid off and\nnot sure what's next?",
+ "feed_answer": "A practical workbook for money and career next steps",
+ "video_frames": {
+  "problem": "Laid off and\nunsure what\ncomes next?",
+  "why": "Take it one\nstep at a time",
+  "answer_label": "START HERE",
+  "points": ["Financial decisions", "Rebuilding your career", "Plan your next steps"],
+  "cta": "Find it at the link in bio"
+ },
+ "instagram": "Laid off and not sure where to start? Take it one step at a time.\n\nThe Layoff Survival Workbook is a practical workbook for anyone working through money decisions and career rebuilding after a layoff.\n\nIt focuses on planning your next steps and moving forward with confidence, so the whole picture feels more manageable.\n\n📘 The Layoff Survival Workbook: A Practical Guide to Managing Your Finances, Rebuilding Your Career and Moving Forward with Confidence, from ApexLit Publishing\n📖 Get it: apexlitpublishinggroup.com/books/9-the-layoff-survival-workbook/\n🔗 Link in bio",
+ "instagram_tags": "#ApexLitPublishing #LayoffSupport #CareerChange #CareerReset #JobSearch #PersonalFinance #Workbook #MovingForward #CareerGrowth",
+ "tiktok": "Laid off and not sure what comes next? The Layoff Survival Workbook walks you through money decisions and rebuilding your career, one step at a time.",
+ "tiktok_tags": "#careertok #careerchange #jobsearch #personalfinance #booktok"
+},
+{
+ "id": "rooted-in-love",
+ "type": "identity",
+ "slot": "2026-12-12T12:15:00-05:00",
+ "imprint": "Cocoa Butter Books",
+ "imprint_label": "COCOA BUTTER BOOKS",
+ "title": "Rooted in Love",
+ "cover": "covers/rooted.png",
+ "page": "https://www.apexlitpublishinggroup.com/books/40-rooted-in-love/",
+ "buy": "https://www.amazon.com/dp/B0F87P78JD",
+ "theme": {"bg":"#3b2218","panel":"#8a5a3c","fg":"#fbf3ea","accent":"#f0c9a0"},
+ "feed_hook": "Black love, family\nand connection to color.",
+ "video_frames": {
+  "hook": "Black love\nand family,\nto color in",
+  "hook_sub": "A coloring book celebrating Black love",
+  "points": ["Black couples", "Black families", "Relax and unwind"],
+  "cta": "Find it at the link in bio"
+ },
+ "instagram": "Black love and family, on the page to color in.\n\nRooted in Love is a coloring book that celebrates Black couples, families and love, bringing relationships and connection to the page.\n\nColor it on a quiet evening, or pick up a page and unwind with someone you love.\n\n🎨 Rooted in Love: A Coloring Book Celebrating Black Love, from Cocoa Butter Books\n📖 Get it: apexlitpublishinggroup.com/books/40-rooted-in-love/\n🔗 Link in bio",
+ "instagram_tags": "#CocoaButterBooks #BlackLove #BlackFamilies #ColoringBook #AdultColoring #BlackCulture #RelaxAndColor #FamilyTime #CelebrateCulture",
+ "tiktok": "Black love and family, to color in. Rooted in Love is a coloring book celebrating Black couples, families and connection.",
+ "tiktok_tags": "#adultcoloring #coloringbook #blacklove #booktok #selfcare"
+}
+]}
