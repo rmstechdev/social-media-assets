@@ -289,6 +289,34 @@
    "tiktok_post_id": "6b18080e37d5e8c5125e4cf8",
    "media_folder": "puzzlevybe/2026-12-08",
    "created": "2026-12-08"
+  },
+  {
+   "id": "sunset-meadow-ponies-jigsaw-puzzle",
+   "title": "Sunset Meadow Ponies",
+   "page": "https://puzzlevybe.com/products/sunset-meadow-ponies-jigsaw-puzzle",
+   "type": "problem_solution",
+   "format": "reel",
+   "pieces": 1000,
+   "music": null,
+   "scheduled_for": "2026-12-13T19:15:00-05:00",
+   "buffer_post_id": "6b1aab6310743a008f034e33",
+   "tiktok_post_id": "6b1aab6c05aece22e386afb1",
+   "media_folder": "puzzlevybe/2026-12-10",
+   "created": "2026-12-10"
+  },
+  {
+   "id": "braided-bonds-jigsaw-puzzle",
+   "title": "Braided Bonds",
+   "page": "https://puzzlevybe.com/products/braided-bonds-jigsaw-puzzle",
+   "type": "identity",
+   "format": "reel",
+   "pieces": 300,
+   "music": null,
+   "scheduled_for": "2026-12-15T19:15:00-05:00",
+   "buffer_post_id": "6b1aab6dc25757311ffcac98",
+   "tiktok_post_id": "6b1aab6ec25757311ffcac9a",
+   "media_folder": "puzzlevybe/2026-12-10",
+   "created": "2026-12-10"
   }
  ]
 }
