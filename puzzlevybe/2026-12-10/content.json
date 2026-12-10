@@ -1,0 +1,70 @@
+{
+ "batch": "PuzzleVybe 2026-12-10",
+ "brand": "puzzlevybe",
+ "sale": {"label": "25% OFF · ENDS DEC 31", "note": "Year-End sale Dec 1-31"},
+ "posts": [
+  {
+   "id": "sunset-meadow-ponies-jigsaw-puzzle",
+   "type": "problem_solution",
+   "format": "reel",
+   "slot": "2026-12-13T19:15:00-05:00",
+   "imprint": "PuzzleVybe",
+   "imprint_label": "PUZZLEVYBE · 1000 PIECES",
+   "title": "Sunset Meadow Ponies",
+   "art": "/home/claude/pv/img/sunset-meadow-ponies-jigsaw-puzzle_art.png",
+   "table": "/home/claude/pv/img/ponies_2.jpg",
+   "page": "https://puzzlevybe.com/products/sunset-meadow-ponies-jigsaw-puzzle",
+   "buy": "https://puzzlevybe.com/products/sunset-meadow-ponies-jigsaw-puzzle",
+   "price": "$41.24",
+   "price_was": "$54.99",
+   "free_shipping": false,
+   "size": "29.5×19.7",
+   "slide2": "Manes and wildflowers,\none piece at a time.",
+   "slide3": "Finish it, then frame it.",
+   "audio": null,
+   "feed_problem": "Need a slower\nSunday evening?",
+   "feed_answer": "Wander out to the meadow instead.",
+   "video_frames": {
+    "problem": "Need a\nslower Sunday\nevening?",
+    "why": "Trade the screen\nfor a quiet\npasture.",
+    "answer_label": "TRY THIS INSTEAD",
+    "points": ["1000-piece puzzle", "29.5×19.7 frameable", "25% off through Dec 31"],
+    "cta": "Sunset Meadow Ponies"
+   },
+   "instagram": "Need a slower Sunday evening?\n\nA 1000-piece jigsaw puzzle of a pinto pony and her fuzzy foal grazing in a meadow at sunset, frameable when finished.\n\nPurple lupines and black-eyed Susans along the edges, a split-rail fence, a sky in pink, violet and gold. Put the phone down, pour something warm and let the meadow come together piece by piece. A lovely gift for horse lovers and anyone who needs a quiet escape.\n\n🐴 Sunset Meadow Ponies · 1000 pieces · 29.5×19.7 frameable\n🏷️ 25% off through Dec 31\n➕ Buy 2 or more, save an extra 10%\n🛒 Shop: puzzlevybe.com/products/sunset-meadow-ponies-jigsaw-puzzle\n🔗 Link in bio",
+   "instagram_tags": "#PuzzleVybe #SunsetMeadowPonies #1000PiecePuzzle #JigsawPuzzle #HorseLovers #HorseArt #CountryLife #ScreenFreeTime #FrameableArt #PuzzleArt",
+   "tiktok": "Need a slower Sunday evening? Sunset Meadow Ponies is a 1000-piece puzzle of a pony and her foal grazing at sunset, frameable when finished and 25% off through Dec 31. Shop at puzzlevybe.com, link in bio.",
+   "tiktok_tags": "#puzzlevybe #jigsawpuzzle #puzzletok #1000piecepuzzle #horselover"
+  },
+  {
+   "id": "braided-bonds-jigsaw-puzzle",
+   "type": "identity",
+   "format": "reel",
+   "slot": "2026-12-15T19:15:00-05:00",
+   "imprint": "PuzzleVybe",
+   "imprint_label": "PUZZLEVYBE · 300 PIECES",
+   "title": "Braided Bonds",
+   "art": "/home/claude/pv/img/braided-bonds-jigsaw-puzzle_art.png",
+   "page": "https://puzzlevybe.com/products/braided-bonds-jigsaw-puzzle",
+   "buy": "https://puzzlevybe.com/products/braided-bonds-jigsaw-puzzle",
+   "price": "$26.24",
+   "price_was": "$34.99",
+   "free_shipping": false,
+   "size": "15×10.2",
+   "slide2": "Braid by braid,\none piece at a time.",
+   "slide3": "Finish it, then frame it.",
+   "audio": null,
+   "feed_hook": "Who braided your\nhair growing up?",
+   "video_frames": {
+    "hook": "Who\nbraided\nyour hair\ngrowing up?",
+    "hook_sub": "Braided Bonds · 300 pieces",
+    "points": ["300-piece puzzle", "15×10.2 frameable", "25% off through Dec 31"],
+    "cta": "Braided Bonds"
+   },
+   "instagram": "Who braided your hair growing up?\n\nA 300-piece jigsaw puzzle of a mother braiding her daughter's hair, framed in bright flowers, frameable when finished.\n\nThe intricate braids, the warm expressions, a tender moment of care. It celebrates family, culture and the role hair plays in storytelling and connection. One of our customer favorites, and a sweet gift for a mom, a daughter or the person who always did your hair.\n\n💐 Braided Bonds · 300 pieces · 15×10.2 frameable\n🏷️ 25% off through Dec 31\n📸 You can also turn your own photo into a puzzle: puzzlevybe.com/products/custom-photo-jigsaw-puzzle\n🛒 Shop: puzzlevybe.com/products/braided-bonds-jigsaw-puzzle\n🔗 Link in bio",
+   "instagram_tags": "#PuzzleVybe #BraidedBonds #300PiecePuzzle #JigsawPuzzle #BlackArt #MotherAndDaughter #NaturalHair #BlackFamilies #FrameableArt #PuzzleArt",
+   "tiktok": "Who braided your hair growing up? Braided Bonds is a 300-piece puzzle of a mother braiding her daughter's hair, frameable when finished and 25% off through Dec 31. Shop at puzzlevybe.com, link in bio.",
+   "tiktok_tags": "#puzzlevybe #jigsawpuzzle #puzzletok #300piecepuzzle #blackart"
+  }
+ ]
+}
