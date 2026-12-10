@@ -324,6 +324,34 @@
       "tiktok_post_id": "6b180dd35d876135eec5d9bc",
       "media_folder": "djbombchelle/2026-12-08",
       "created": "2026-12-08"
+    },
+    {
+      "format": "feed image",
+      "music": null,
+      "media_folder": "djbombchelle/2026-12-10",
+      "created": "2026-12-10",
+      "id": "hip-hop-for-jazz-lovers-volume-1",
+      "title": "Hip Hop For Jazz Lovers Volume 1",
+      "brand": "Slamdino Entertainment",
+      "page": "https://www.djbombchellemusic.com/albums/hip-hop-for-jazz-lovers-volume-1",
+      "hook": "Lean in close. Then turn it up.",
+      "scheduled_for": "2026-12-14T19:45:00-05:00",
+      "buffer_post_id": "6b1ab1268f08fd5e8867ea8f",
+      "tiktok_post_id": "6b1ab12ec25757311ffe550f"
+    },
+    {
+      "format": "feed image",
+      "music": null,
+      "media_folder": "djbombchelle/2026-12-10",
+      "created": "2026-12-10",
+      "id": "keep-keeping-on",
+      "title": "Keep Keeping On",
+      "brand": "Jamese",
+      "page": "https://www.djbombchellemusic.com/albums/keep-keeping-on",
+      "hook": "Tuesday's heavy. Keep keeping on.",
+      "scheduled_for": "2026-12-15T19:45:00-05:00",
+      "buffer_post_id": "6b1ab12fc25757311ffe5510",
+      "tiktok_post_id": "6b1ab1338f08fd5e8867ef42"
     }
   ]
 }
