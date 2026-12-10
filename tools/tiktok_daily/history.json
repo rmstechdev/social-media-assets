@@ -77,6 +77,45 @@
    "buffer_post_id": "6b18ca4694ff62185636d788",
    "media_folder": "tiktok_daily/2026-12-09",
    "created": "2026-12-08"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-10",
+   "slot": "2026-12-10T18:15:00-05:00",
+   "id": "money-math-for-kids",
+   "title": "Money Math for Kids",
+   "hook": "Can your kid count back the change?",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Study Flow.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-frugal-living.mp4",
+   "buffer_post_id": "6b1a1b7ceaf8fcd7aca0a964",
+   "media_folder": "tiktok_daily/2026-12-10",
+   "created": "2026-12-09"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-10",
+   "slot": "2026-12-10T12:45:00-05:00",
+   "id": "radiant-reflection-jigsaw-puzzle",
+   "title": "Radiant Reflection",
+   "hook": "Bold color, one piece at a time.",
+   "music": "Afro House Instrumentals for Work & Driving/Coastal Motion.mp3",
+   "audio_source": "puzzlevybe/2026-12-01/custom-photo-jigsaw-puzzle-reel.mp4",
+   "buffer_post_id": "6b1a1b7a263843d08b3b46e8",
+   "media_folder": "tiktok_daily/2026-12-10",
+   "created": "2026-12-09"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-10",
+   "slot": "2026-12-10T17:15:00-05:00",
+   "id": "afro-house-instrumentals-for-work-driving",
+   "title": "Afro House Instrumentals for Work & Driving",
+   "hook": "Inbox open. Beat on. Get it done.",
+   "music": "Afro House Instrumentals for Work & Driving/No Red Lights.mp3",
+   "audio_source": "apexlit/trial/2026-11-26/al-trial-breaking-into-tech.mp4",
+   "buffer_post_id": "6b1a1b7b263843d08b3b46e9",
+   "media_folder": "tiktok_daily/2026-12-10",
+   "created": "2026-12-09"
   }
  ]
 }
