@@ -116,6 +116,58 @@
    "buffer_post_id": "6b1a1b7b263843d08b3b46e9",
    "media_folder": "tiktok_daily/2026-12-10",
    "created": "2026-12-09"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-11",
+   "slot": "2026-12-11T15:15:00-05:00",
+   "id": "grade-2-reading-comprehension-workbook",
+   "title": "Grade 2 Reading Comprehension Workbook",
+   "hook": "Second grade reading feeling shaky?",
+   "music": "Afro House Instrumentals for Work & Driving/Ocean Road.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-senior-cursive-handwriting.mp4",
+   "buffer_post_id": "6b1b6d5b8c76380bdda99ef1",
+   "media_folder": "tiktok_daily/2026-12-11",
+   "created": "2026-12-10"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-11",
+   "slot": "2026-12-11T19:45:00-05:00",
+   "id": "shades-of-achievement",
+   "title": "Shades of Achievement",
+   "hook": "For the men who suit up and show up.",
+   "music": "Better Days: Uplifting Deep House Anthems Vol. 1/Know What You Stand For.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-you-can-beat-imposter-syndrome.mp4",
+   "buffer_post_id": "6b1b6d5cac1d802c2bec9e5b",
+   "media_folder": "tiktok_daily/2026-12-11",
+   "created": "2026-12-10"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-11",
+   "slot": "2026-12-11T12:45:00-05:00",
+   "id": "western-elegance-jigsaw-puzzle",
+   "title": "Western Elegance",
+   "hook": "Boots on, hat tipped, color everywhere.",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Study Flow.mp3",
+   "audio_source": "tiktok_daily/2026-12-08/market-day-harvest-jigsaw-puzzle-reel.mp4",
+   "buffer_post_id": "6b1b6d53898034b45231d455",
+   "media_folder": "tiktok_daily/2026-12-11",
+   "created": "2026-12-10"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-11",
+   "slot": "2026-12-11T17:15:00-05:00",
+   "id": "velvet-vibes-vol-1-r-b-neo-soul-grooves",
+   "title": "Velvet Vibes, Vol. 1: R&B & Neo-Soul Grooves",
+   "hook": "Friday night, slow it all the way down.",
+   "music": "Velvet Vibes, Vol. 1: R&B & Neo-Soul Grooves/Soft Girl Era.mp3",
+   "audio_source": "apexlit/trial/2026-11-26/al-trial-hf-fashion.mp4",
+   "buffer_post_id": "6b1b6d5ca8083ebd21666abd",
+   "media_folder": "tiktok_daily/2026-12-11",
+   "created": "2026-12-10"
   }
  ]
 }
