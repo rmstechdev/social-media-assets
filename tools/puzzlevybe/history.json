@@ -317,6 +317,20 @@
    "tiktok_post_id": "6b1aab6ec25757311ffcac9a",
    "media_folder": "puzzlevybe/2026-12-10",
    "created": "2026-12-10"
+  },
+  {
+   "id": "tea-time-in-bloom-jigsaw-puzzle",
+   "title": "Tea Time in Bloom",
+   "page": "https://puzzlevybe.com/products/tea-time-in-bloom-jigsaw-puzzle",
+   "type": "problem_solution",
+   "format": "reel",
+   "pieces": 500,
+   "music": null,
+   "scheduled_for": "2026-12-16T18:15:00-05:00",
+   "buffer_post_id": "6b1d4e2cbc9ba00e326af101",
+   "tiktok_post_id": "6b1d4e30f30f22d706cb2c7e",
+   "media_folder": "puzzlevybe/2026-12-12",
+   "created": "2026-12-12"
   }
  ]
 }
