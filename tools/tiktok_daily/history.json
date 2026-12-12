@@ -168,6 +168,45 @@
    "buffer_post_id": "6b1b6d5ca8083ebd21666abd",
    "media_folder": "tiktok_daily/2026-12-11",
    "created": "2026-12-10"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-12",
+   "slot": "2026-12-12T15:15:00-05:00",
+   "id": "cybersecurity-for-the-modern-family",
+   "title": "Cybersecurity for the Modern Family",
+   "hook": "Who has your Wi-Fi password?",
+   "music": "Afro House Instrumentals for Work & Driving/No Red Lights.mp3",
+   "audio_source": "apexlit/trial/2026-11-26/al-trial-breaking-into-tech.mp4",
+   "buffer_post_id": "6b1cbeb06424bceeb2f5622a",
+   "media_folder": "tiktok_daily/2026-12-12",
+   "created": "2026-12-11"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-12",
+   "slot": "2026-12-12T19:45:00-05:00",
+   "id": "black-college-drumline",
+   "title": "Black College Drumline",
+   "hook": "Can you hear the snares?",
+   "music": "Afro House Instrumentals for Work & Driving/Clocked Out.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-exam-prep-math-grade-6.mp4",
+   "buffer_post_id": "6b1cbeb5669944ad5fb017bf",
+   "media_folder": "tiktok_daily/2026-12-12",
+   "created": "2026-12-11"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-12",
+   "slot": "2026-12-12T12:45:00-05:00",
+   "id": "feel-the-mix-jigsaw-puzzle",
+   "title": "Feel the Mix",
+   "hook": "Who's on the music at your cookout?",
+   "music": "Afro House Instrumentals for Work & Driving/Ocean Road.mp3",
+   "audio_source": "puzzlevybe/2026-12-01/urban-romance-jigsaw-puzzle-reel.mp4",
+   "buffer_post_id": "6b1cbeb66424bceeb2f5636a",
+   "media_folder": "tiktok_daily/2026-12-12",
+   "created": "2026-12-11"
   }
  ]
 }
