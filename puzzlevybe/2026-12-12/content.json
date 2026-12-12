@@ -1,0 +1,47 @@
+{
+ "batch": "PuzzleVybe 2026-12-12",
+ "brand": "puzzlevybe",
+ "sale": {
+  "label": "25% OFF · ENDS DEC 31",
+  "note": "Year-End sale Dec 1-31"
+ },
+ "posts": [
+  {
+   "id": "tea-time-in-bloom-jigsaw-puzzle",
+   "type": "problem_solution",
+   "format": "reel",
+   "slot": "2026-12-16T18:15:00-05:00",
+   "imprint": "PuzzleVybe",
+   "imprint_label": "PUZZLEVYBE · 500 PIECES",
+   "title": "Tea Time in Bloom",
+   "art": "/tmp/claude-0/-home-claude-social-media-assets/c02ba6d3-251e-5447-b010-922e5fd0df8f/scratchpad/dl/tea-time-in-bloom-jigsaw-puzzle_art.png",
+   "table": "/tmp/claude-0/-home-claude-social-media-assets/c02ba6d3-251e-5447-b010-922e5fd0df8f/scratchpad/dl/tea-time-in-bloom-jigsaw-puzzle_2.jpg",
+   "page": "https://puzzlevybe.com/products/tea-time-in-bloom-jigsaw-puzzle",
+   "buy": "https://puzzlevybe.com/products/tea-time-in-bloom-jigsaw-puzzle",
+   "price": "$33.74",
+   "price_was": "$44.99",
+   "free_shipping": false,
+   "size": "20.5×15",
+   "slide2": "Scones and teacups,\none piece at a time.",
+   "slide3": "Finish it, then frame it.",
+   "audio": null,
+   "feed_problem": "Looking for a\nthank-you gift?",
+   "feed_answer": "Give a garden tea to piece together.",
+   "video_frames": {
+    "problem": "Need a\nthank-you\ngift?",
+    "why": "Give them an\nafternoon tea\nto build.",
+    "answer_label": "TRY THIS INSTEAD",
+    "points": [
+     "500-piece puzzle",
+     "20.5×15 frameable",
+     "25% off through Dec 31"
+    ],
+    "cta": "Tea Time in Bloom"
+   },
+   "instagram": "Still looking for a thank-you gift?\n\nA 500-piece jigsaw puzzle of a garden afternoon tea with macarons, scones and finger sandwiches, frameable when finished.\n\nFloral teacups, a matching teapot and a bright bouquet under trailing wisteria give you plenty of detail to enjoy. Brew a pot, take your time and piece the table together. A thoughtful thank-you or new home gift for tea lovers and bakers.\n\n🫖 Tea Time in Bloom · 500 pieces · 20.5×15 frameable\n🏷️ 25% off through Dec 31\n➕ Buy 2 or more, save an extra 10%\n🛒 Shop: puzzlevybe.com/products/tea-time-in-bloom-jigsaw-puzzle\n🔗 Link in bio",
+   "instagram_tags": "#PuzzleVybe #TeaTimeInBloom #500PiecePuzzle #JigsawPuzzle #TeaLovers #AfternoonTea #ThankYouGift #FoodArt #FrameableArt #PuzzleArt",
+   "tiktok": "Still looking for a thank-you gift? Tea Time in Bloom is a 500-piece puzzle of a garden afternoon tea, frameable when finished and 25% off through Dec 31. Shop at puzzlevybe.com, link in bio.",
+   "tiktok_tags": "#puzzlevybe #jigsawpuzzle #puzzletok #500piecepuzzle #tealovers"
+  }
+ ]
+}
