@@ -207,6 +207,58 @@
    "buffer_post_id": "6b1cbeb66424bceeb2f5636a",
    "media_folder": "tiktok_daily/2026-12-12",
    "created": "2026-12-11"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-13",
+   "slot": "2026-12-13T15:15:00-05:00",
+   "id": "breaking-into-tech-without-a-degree",
+   "title": "Breaking Into Tech Without a Degree",
+   "hook": "Help desk, cloud or cybersecurity: which would you try first?",
+   "music": "Afro House Instrumentals for Work & Driving/No Red Lights.mp3",
+   "audio_source": "apexlit/trial/2026-11-26/al-trial-breaking-into-tech.mp4",
+   "buffer_post_id": "6b1e1073cc218f1d977fd4f0",
+   "media_folder": "tiktok_daily/2026-12-13",
+   "created": "2026-12-12"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-13",
+   "slot": "2026-12-13T19:45:00-05:00",
+   "id": "3rd-grade-fractions-missing-operand",
+   "title": "3rd Grade Fractions & Missing Operand Mastery Workbook",
+   "hook": "Can your third grader fill in the blank in 7 x __ = 42?",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Cracked Vinyl Reverie (1).mp3",
+   "audio_source": "apexlit/trial/2026-11-26/al-trial-test-prep-math-4-5.mp4",
+   "buffer_post_id": "6b1e107357640054285347f8",
+   "media_folder": "tiktok_daily/2026-12-13",
+   "created": "2026-12-12"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-13",
+   "slot": "2026-12-13T17:15:00-05:00",
+   "id": "lounge-theory-boom-bap-soulful-beats-vol-1",
+   "title": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1",
+   "hook": "Sunday reset: dishes done, head nodding.",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Study Flow.mp3",
+   "audio_source": "tiktok_daily/2026-12-08/market-day-harvest-jigsaw-puzzle-reel.mp4",
+   "buffer_post_id": "6b1e1074bee0e9daaeb8e792",
+   "media_folder": "tiktok_daily/2026-12-13",
+   "created": "2026-12-12"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-13",
+   "slot": "2026-12-13T12:45:00-05:00",
+   "id": "run-your-race-jigsaw-puzzle",
+   "title": "Run Your Race",
+   "hook": "Which runner are you cheering for?",
+   "music": "Afro House Instrumentals for Work & Driving/Coastal Motion.mp3",
+   "audio_source": "puzzlevybe/2026-12-01/custom-photo-jigsaw-puzzle-reel.mp4",
+   "buffer_post_id": "6b1e10742efac0defcf31eb4",
+   "media_folder": "tiktok_daily/2026-12-13",
+   "created": "2026-12-12"
   }
  ]
 }
