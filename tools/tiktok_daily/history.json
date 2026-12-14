@@ -259,6 +259,58 @@
    "buffer_post_id": "6b1e10742efac0defcf31eb4",
    "media_folder": "tiktok_daily/2026-12-13",
    "created": "2026-12-12"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T15:15:00-05:00",
+   "id": "will-ai-take-my-job",
+   "title": "Will AI Take My Job?",
+   "hook": "Which parts of your job could AI do?",
+   "music": "Afro House Instrumentals for Work & Driving/Coastal Motion.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-protect-home-from-scammers.mp4",
+   "buffer_post_id": "6b1f61c55f81751efe46e11c",
+   "media_folder": "tiktok_daily/2026-12-14",
+   "created": "2026-12-13"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T19:45:00-05:00",
+   "id": "essential-math-book-for-kindergarten",
+   "title": "Essential Math Book for Kindergarten",
+   "hook": "3 fingers up, then 2 more. How many?",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Study Flow.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-frugal-living.mp4",
+   "buffer_post_id": "6b1f61c5cc218f1d97e42384",
+   "media_folder": "tiktok_daily/2026-12-14",
+   "created": "2026-12-13"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T12:45:00-05:00",
+   "id": "riverside-glow-jigsaw-puzzle",
+   "title": "Riverside Glow",
+   "hook": "Can you sort all those lit windows?",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Cracked Vinyl Reverie (1).mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-caregiver-organizer.mp4",
+   "buffer_post_id": "6b1f61c6cc218f1d97e42386",
+   "media_folder": "tiktok_daily/2026-12-14",
+   "created": "2026-12-13"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-14",
+   "slot": "2026-12-14T17:15:00-05:00",
+   "id": "rise-up-and-rock-steady-uplifting-lovers-rock-roots-reggae",
+   "title": "Rise Up And Rock Steady: Uplifting Lovers Rock & Roots Reggae",
+   "hook": "Pot on, bass low, sway a little.",
+   "music": "Rise Up And Rock Steady: Uplifting Lovers Rock & Roots Reggae/Keep Pushing On.mp3",
+   "audio_source": "apexlit/trial/2026-11-26/al-trial-hf-wordsearch.mp4",
+   "buffer_post_id": "6b1f61c75f81751efe46e125",
+   "media_folder": "tiktok_daily/2026-12-14",
+   "created": "2026-12-13"
   }
  ]
 }
