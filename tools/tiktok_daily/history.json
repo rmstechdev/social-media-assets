@@ -311,6 +311,45 @@
    "buffer_post_id": "6b1f61c75f81751efe46e125",
    "media_folder": "tiktok_daily/2026-12-14",
    "created": "2026-12-13"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-15",
+   "slot": "2026-12-15T15:15:00-05:00",
+   "id": "cybersecurity-small-business",
+   "title": "A Quick Guide to Cybersecurity for Small Business",
+   "hook": "You run a small shop. Who's guarding your customers' data?",
+   "music": "Afro House Instrumentals for Work & Driving/Ocean Road.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-senior-cursive-handwriting.mp4",
+   "buffer_post_id": "6b20b35948a3319c55152fd3",
+   "media_folder": "tiktok_daily/2026-12-15",
+   "created": "2026-12-14"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-15",
+   "slot": "2026-12-15T19:45:00-05:00",
+   "id": "curvy-couture",
+   "title": "Curvy Couture Coloring Book",
+   "hook": "Which dress gets your color first?",
+   "music": "Afro House Instrumentals for Work & Driving/No Red Lights.mp3",
+   "audio_source": "apexlit/trial/2026-11-26/al-trial-breaking-into-tech.mp4",
+   "buffer_post_id": "6b20b3598f61f5c2da4c8b7a",
+   "media_folder": "tiktok_daily/2026-12-15",
+   "created": "2026-12-14"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-15",
+   "slot": "2026-12-15T14:15:00-05:00",
+   "id": "aurora-dreams-jigsaw-puzzle",
+   "title": "Aurora Dreams",
+   "hook": "Green, blue or pink: which do you sort first?",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Study Flow.mp3",
+   "audio_source": "puzzlevybe/2026-12-01/heritage-radiance-jigsaw-puzzle-reel.mp4",
+   "buffer_post_id": "6b20b359cc9637228447e51d",
+   "media_folder": "tiktok_daily/2026-12-15",
+   "created": "2026-12-14"
   }
  ]
 }
