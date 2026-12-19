@@ -350,6 +350,45 @@
    "buffer_post_id": "6b20b359cc9637228447e51d",
    "media_folder": "tiktok_daily/2026-12-15",
    "created": "2026-12-14"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-19",
+   "slot": "2026-12-19T15:15:00-05:00",
+   "id": "retirement-blueprint",
+   "title": "Retirement Blueprint",
+   "hook": "Retiring soon and not sure where to start?",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Study Flow.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-frugal-living.mp4",
+   "buffer_post_id": "6b25f94dd0c4ec9f2a3364bb",
+   "media_folder": "tiktok_daily/2026-12-19",
+   "created": "2026-12-18"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-19",
+   "slot": "2026-12-19T19:45:00-05:00",
+   "id": "color-your-dreams",
+   "title": "Color Your Dreams",
+   "hook": "Coloring time with a STEM twist.",
+   "music": "Afro House Instrumentals for Work & Driving/Coastal Motion.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-protect-home-from-scammers.mp4",
+   "buffer_post_id": "6b25f94d4d1fecd24a82c008",
+   "media_folder": "tiktok_daily/2026-12-19",
+   "created": "2026-12-18"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-19",
+   "slot": "2026-12-19T12:45:00-05:00",
+   "id": "vibrant-confidence-jigsaw-puzzle",
+   "title": "Vibrant Confidence",
+   "hook": "How much color fits in 300 pieces?",
+   "music": "Lounge Theory: Boom Bap & Soulful Beats Vol. 1/Cracked Vinyl Reverie (1).mp3",
+   "audio_source": "apexlit/trial/2026-11-26/al-trial-test-prep-math-4-5.mp4",
+   "buffer_post_id": "6b25f94e4d1fecd24a82c009",
+   "media_folder": "tiktok_daily/2026-12-19",
+   "created": "2026-12-18"
   }
  ]
 }
