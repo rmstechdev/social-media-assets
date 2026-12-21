@@ -293,6 +293,45 @@
       "tiktok_post_id": "6b2537c3f27a1a04fe493c22",
       "media_folder": "apexlit/2026-12-18",
       "created": "2026-12-18"
+    },
+    {
+      "id": "grade-2-reading-comprehension",
+      "page": "https://www.apexlitpublishinggroup.com/books/16-grade-2-reading-comprehension-workbook/",
+      "imprint": "Bright Minds Prep",
+      "type": "problem_solution",
+      "format": "reel",
+      "music": null,
+      "scheduled_for": "2026-12-23T12:15:00-05:00",
+      "buffer_post_id": "6b292c7936fe7bcd7ca5db02",
+      "tiktok_post_id": "6b292c7a36fe7bcd7ca5db27",
+      "media_folder": "apexlit/2026-12-21",
+      "created": "2026-12-21"
+    },
+    {
+      "id": "beat-imposter-syndrome",
+      "page": "https://www.apexlitpublishinggroup.com/books/65-you-can-beat-imposter-syndrome/",
+      "imprint": "ApexLit Publishing",
+      "type": "problem_solution",
+      "format": "reel",
+      "music": null,
+      "scheduled_for": "2026-12-24T12:15:00-05:00",
+      "buffer_post_id": "6b292c7a51a9525f6b55a2c7",
+      "tiktok_post_id": "6b292c7b2532c7b73d655c6c",
+      "media_folder": "apexlit/2026-12-21",
+      "created": "2026-12-21"
+    },
+    {
+      "id": "beautiful-african-landscapes",
+      "page": "https://www.apexlitpublishinggroup.com/books/25-beautiful-african-landscapes/",
+      "imprint": "Cocoa Butter Books",
+      "type": "identity",
+      "format": "feed image",
+      "music": null,
+      "scheduled_for": "2026-12-26T12:15:00-05:00",
+      "buffer_post_id": "6b292c7b4ebbe9be48dbf72f",
+      "tiktok_post_id": "6b292c7c51a9525f6b55a2c9",
+      "media_folder": "apexlit/2026-12-21",
+      "created": "2026-12-21"
     }
   ]
 }
