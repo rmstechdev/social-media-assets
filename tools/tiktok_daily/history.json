@@ -389,6 +389,71 @@
    "buffer_post_id": "6b25f94e4d1fecd24a82c009",
    "media_folder": "tiktok_daily/2026-12-19",
    "created": "2026-12-18"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T15:15:00-05:00",
+   "id": "protect-your-home-from-scammers",
+   "title": "Protect Your Home From Scammers",
+   "hook": "Do you know the warning signs of deed fraud?",
+   "music": "Afro House Instrumentals for Work & Driving/One More Exit.mp3",
+   "audio_source": "apexlit/trial/2026-11-26/al-trial-cybersecurity-small-business.mp4",
+   "buffer_post_id": "6b29eee563db521ce11cab36",
+   "media_folder": "tiktok_daily/2026-12-22",
+   "created": "2026-12-21"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T19:45:00-05:00",
+   "id": "luxury-living",
+   "title": "Luxury Living",
+   "hook": "Pick a room, pick your colors.",
+   "music": "Afro House Instrumentals for Work & Driving/Clocked Out.mp3",
+   "audio_source": "apexlit/trial/2026-12-02/al-trial-w2-exam-prep-math-grade-6.mp4",
+   "buffer_post_id": "6b29eee657f52dcb11f68bdd",
+   "media_folder": "tiktok_daily/2026-12-22",
+   "created": "2026-12-21"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T12:45:00-05:00",
+   "id": "built-in-boston",
+   "title": "Built In Boston",
+   "hook": "Midday reset, volume up.",
+   "music": "Built In Boston/Boston Bounce.mp3",
+   "audio_source": "djbombchelle/trial/2026-11-26/dj-trial-01.mp4",
+   "buffer_post_id": "6b29eee663db521ce11cac37",
+   "media_folder": "tiktok_daily/2026-12-22",
+   "created": "2026-12-21"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T17:15:00-05:00",
+   "id": "the-soul-lounge-vol-2-neo-soul-jazz-r-b-grooves",
+   "title": "The Soul Lounge, Vol. 2",
+   "hook": "Dinner's on, lights low.",
+   "music": "The Soul Lounge, Vol. 2: Neo-Soul & Jazz R&B Grooves/Changed Man.mp3",
+   "audio_source": "djbombchelle/trial/2026-11-26/dj-trial-07.mp4",
+   "buffer_post_id": "6b29eee757f52dcb11f68e52",
+   "media_folder": "tiktok_daily/2026-12-22",
+   "created": "2026-12-21"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-22",
+   "slot": "2026-12-22T12:45:00-05:00",
+   "id": "coral-reef-voyage-jigsaw-puzzle",
+   "title": "Coral Reef Voyage",
+   "hook": "Can you spot the purple starfish?",
+   "music": "Afro House Instrumentals for Work & Driving/Ocean Road.mp3",
+   "audio_source": "puzzlevybe/2026-12-01/urban-romance-jigsaw-puzzle-reel.mp4",
+   "buffer_post_id": "6b29eee88ce2727aa119df05",
+   "media_folder": "tiktok_daily/2026-12-22",
+   "created": "2026-12-21"
   }
  ]
 }
