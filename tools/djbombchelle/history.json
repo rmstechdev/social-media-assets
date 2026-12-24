@@ -436,6 +436,34 @@
    "tiktok_post_id": "6b2a8312f3df25188816ec4c",
    "media_folder": "djbombchelle/2026-12-22",
    "created": "2026-12-22"
+  },
+  {
+   "id": "long-way-home",
+   "title": "Long Way Home",
+   "brand": "Rob Bobby & Bob",
+   "page": "https://www.djbombchellemusic.com/albums/long-way-home",
+   "hook": "Windows down. Take the long way home.",
+   "format": "feed image",
+   "music": null,
+   "scheduled_for": "2026-12-28T19:45:00-05:00",
+   "buffer_post_id": "6b2d25e1cf4001168b7fea84",
+   "tiktok_post_id": "6b2d25e3f3f624c49fe66d0f",
+   "media_folder": "djbombchelle/2026-12-24",
+   "created": "2026-12-24"
+  },
+  {
+   "id": "get-up-and-dancehall-vol-1-clean-island-riddims-for-the-soul",
+   "title": "Get up and Dancehall, Vol. 1",
+   "brand": "Slamdino Entertainment",
+   "page": "https://www.djbombchellemusic.com/albums/get-up-and-dancehall-vol-1-clean-island-riddims-for-the-soul",
+   "hook": "Get up. The floor is yours.",
+   "format": "feed image",
+   "music": null,
+   "scheduled_for": "2026-12-29T19:45:00-05:00",
+   "buffer_post_id": "6b2d25e23c91e9ee39a8ead6",
+   "tiktok_post_id": "6b2d25e419ced2050abc131d",
+   "media_folder": "djbombchelle/2026-12-24",
+   "created": "2026-12-24"
   }
  ]
 }
