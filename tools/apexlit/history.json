@@ -332,6 +332,32 @@
       "tiktok_post_id": "6b292c7c51a9525f6b55a2c9",
       "media_folder": "apexlit/2026-12-21",
       "created": "2026-12-21"
+    },
+    {
+      "id": "ai-agent-governance",
+      "page": "https://www.apexlitpublishinggroup.com/books/71-a-quick-guide-to-ai-agent-governance-for-it-professionals/",
+      "imprint": "TechVerse Technology Books",
+      "scheduled_for": "2026-12-28T12:15:00-05:00",
+      "buffer_post_id": "6b2e726e9150bd720a424957",
+      "tiktok_post_id": "6b2e726e73b72b98a4b03307",
+      "type": "problem_solution",
+      "format": "reel",
+      "music": null,
+      "media_folder": "apexlit/2026-12-25",
+      "created": "2026-12-25"
+    },
+    {
+      "id": "grade-3-fractions-missing-operand",
+      "page": "https://www.apexlitpublishinggroup.com/books/11-3rd-grade-fractions-missing-operand-mastery-workbook/",
+      "imprint": "Bright Minds Prep",
+      "scheduled_for": "2026-12-30T12:15:00-05:00",
+      "buffer_post_id": "6b2e726f1190b2fe849a3c34",
+      "tiktok_post_id": "6b2e726fb153ef714d2da39d",
+      "type": "problem_solution",
+      "format": "reel",
+      "music": null,
+      "media_folder": "apexlit/2026-12-25",
+      "created": "2026-12-25"
     }
   ]
 }
