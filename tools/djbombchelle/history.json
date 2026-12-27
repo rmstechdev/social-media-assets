@@ -428,42 +428,48 @@
    "title": "She's Got My Back",
    "brand": "Brodrick Wilson",
    "page": "https://www.djbombchellemusic.com/albums/she-s-got-my-back",
-   "hook": "For the one who always has you.",
+   "hook": "Send this to the person who answers on the first ring.",
    "format": "feed image",
    "music": null,
    "scheduled_for": "2026-12-27T20:45:00-05:00",
    "buffer_post_id": "6b2a83081ecaf665dc460208",
    "tiktok_post_id": "6b2a8312f3df25188816ec4c",
-   "media_folder": "djbombchelle/2026-12-22",
-   "created": "2026-12-22"
+   "media_folder": "djbombchelle/2026-12-26-rehook",
+   "created": "2026-12-22",
+   "old_hook": "For the one who always has you.",
+   "hook_type": "send"
   },
   {
    "id": "long-way-home",
    "title": "Long Way Home",
    "brand": "Rob Bobby & Bob",
    "page": "https://www.djbombchellemusic.com/albums/long-way-home",
-   "hook": "Windows down. Take the long way home.",
+   "hook": "Some songs make you want to call your grandmother after.",
    "format": "feed image",
    "music": null,
    "scheduled_for": "2026-12-28T19:45:00-05:00",
    "buffer_post_id": "6b2d25e1cf4001168b7fea84",
    "tiktok_post_id": "6b2d25e3f3f624c49fe66d0f",
-   "media_folder": "djbombchelle/2026-12-24",
-   "created": "2026-12-24"
+   "media_folder": "djbombchelle/2026-12-26-rehook",
+   "created": "2026-12-24",
+   "old_hook": "Windows down. Take the long way home.",
+   "hook_type": "truth"
   },
   {
    "id": "get-up-and-dancehall-vol-1-clean-island-riddims-for-the-soul",
    "title": "Get up and Dancehall, Vol. 1",
    "brand": "Slamdino Entertainment",
    "page": "https://www.djbombchellemusic.com/albums/get-up-and-dancehall-vol-1-clean-island-riddims-for-the-soul",
-   "hook": "Get up. The floor is yours.",
+   "hook": "POV: your aunt hears the first beat and kicks off her shoes.",
    "format": "feed image",
    "music": null,
    "scheduled_for": "2026-12-29T19:45:00-05:00",
    "buffer_post_id": "6b2d25e23c91e9ee39a8ead6",
    "tiktok_post_id": "6b2d25e419ced2050abc131d",
-   "media_folder": "djbombchelle/2026-12-24",
-   "created": "2026-12-24"
+   "media_folder": "djbombchelle/2026-12-26-rehook",
+   "created": "2026-12-24",
+   "old_hook": "Get up. The floor is yours.",
+   "hook_type": "pov"
   }
  ]
 }
