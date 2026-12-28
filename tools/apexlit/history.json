@@ -358,6 +358,19 @@
       "music": null,
       "media_folder": "apexlit/2026-12-25",
       "created": "2026-12-25"
+    },
+    {
+      "id": "frugal-living",
+      "page": "https://www.apexlitpublishinggroup.com/books/62-frugal-living/",
+      "imprint": "ApexLit Publishing",
+      "scheduled_for": "2026-12-31T12:15:00-05:00",
+      "buffer_post_id": "6b3266f7ceb6a7ba67e80fc7",
+      "tiktok_post_id": "6b3266f73df01f0eeeb02815",
+      "type": "problem_solution",
+      "format": "reel",
+      "music": null,
+      "media_folder": "apexlit/2026-12-28",
+      "created": "2026-12-28"
     }
   ]
 }
