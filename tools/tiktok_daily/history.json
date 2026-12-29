@@ -578,6 +578,68 @@
    "buffer_post_id": "6b31d75231208f43e1d37833",
    "media_folder": "tiktok_daily/2026-12-28",
    "created": "2026-12-27"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T15:15:00-05:00",
+   "id": "money-math-for-kids",
+   "title": "Money Math for Kids",
+   "hook": "Can your 2nd grader make change?",
+   "music": "Afro House Instrumentals for Work & Driving/Clocked Out.mp3",
+   "buffer_post_id": "6b33297f28d8733306dd9ab9",
+   "media_folder": "tiktok_daily/2026-12-29",
+   "created": "2026-12-28"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T19:45:00-05:00",
+   "id": "shores-of-serenity",
+   "title": "Shores of Serenity",
+   "hook": "Need a quick break that isn't a screen?",
+   "music": "Hip Hop For Jazz Lovers Volume 5/Blue Notes in the Concrete (1).mp3",
+   "buffer_post_id": "6b33297f13c76ae062164ae2",
+   "media_folder": "tiktok_daily/2026-12-29",
+   "created": "2026-12-28"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T14:15:00-05:00",
+   "id": "merengue-instrumentals-vol-1-caribbean-rhythms",
+   "title": "Merengue Instrumentals, Vol. 1: Caribbean Rhythms",
+   "hook": "Tag the friend who turns every chore into a dance break.",
+   "hook_type": "send",
+   "music": "Merengue Instrumentals, Vol. 1: Caribbean Rhythms/Ritmo De Ahora.mp3",
+   "buffer_post_id": "6b3329807cf40506c8710eff",
+   "media_folder": "tiktok_daily/2026-12-29",
+   "created": "2026-12-28"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T17:15:00-05:00",
+   "id": "sweet-heat-uplifting-r-b-grooves",
+   "title": "Sweet Heat: Uplifting R&B Grooves",
+   "hook": "The best part of the day is the first ten minutes after you sit down.",
+   "hook_type": "truth",
+   "music": "Sweet Heat: Uplifting R&B Grooves/Just Throw It On.mp3",
+   "buffer_post_id": "6b332981f01cea63a0ce6dd2",
+   "media_folder": "tiktok_daily/2026-12-29",
+   "created": "2026-12-28"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-29",
+   "slot": "2026-12-29T12:45:00-05:00",
+   "id": "vibrant-leap-jigsaw-puzzle",
+   "title": "Vibrant Leap",
+   "hook": "Edges first, or those big eyes?",
+   "music": "Afro House Instrumentals for Work & Driving/One More Exit.mp3",
+   "buffer_post_id": "6b33298113c76ae062164aea",
+   "media_folder": "tiktok_daily/2026-12-29",
+   "created": "2026-12-28"
   }
  ]
 }
