@@ -640,6 +640,68 @@
    "buffer_post_id": "6b33298113c76ae062164aea",
    "media_folder": "tiktok_daily/2026-12-29",
    "created": "2026-12-28"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-30",
+   "slot": "2026-12-30T15:15:00-05:00",
+   "id": "apexlit-breaking-into-tech",
+   "title": "Breaking Into Tech Without a Degree",
+   "hook": "Want an IT job but no degree?",
+   "music": "Focus Flow: Lo-Fi Study Beats Vol. 1/Chasing Papers.mp3",
+   "buffer_post_id": "6b347ac157756705bf92729d",
+   "media_folder": "tiktok_daily/2026-12-30",
+   "created": "2026-12-29"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-30",
+   "slot": "2026-12-30T19:45:00-05:00",
+   "id": "apexlit-smooth-and-seasoned",
+   "title": "Smooth and Seasoned",
+   "hook": "Hard to shop for a man who loves style?",
+   "music": "Lo-Fi Afrobeats Vol. 1/Sunkissed Frequencies.mp3",
+   "buffer_post_id": "6b347ac12a68e87cc6a93c6c",
+   "media_folder": "tiktok_daily/2026-12-30",
+   "created": "2026-12-29"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-30",
+   "slot": "2026-12-30T14:15:00-05:00",
+   "id": "bachata-instrumentals-vol-1",
+   "title": "Bachata Instrumentals Vol 1",
+   "hook": "POV: you swore you can't dance, then this comes on at the cookout.",
+   "hook_type": "pov",
+   "music": "Bachata Instrumentals Vol 1/Paso Rapido.mp3",
+   "buffer_post_id": "6b347ac2929979eff794b111",
+   "media_folder": "tiktok_daily/2026-12-30",
+   "created": "2026-12-29"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-30",
+   "slot": "2026-12-30T17:15:00-05:00",
+   "id": "focus-flow-lo-fi-study-beats-vol-1",
+   "title": "Focus Flow: Lo-Fi Study Beats Vol. 1",
+   "hook": "Nobody tells you the playlist is half of studying at 11pm.",
+   "hook_type": "truth",
+   "music": "Focus Flow: Lo-Fi Study Beats Vol. 1/Late Night Pages.mp3",
+   "buffer_post_id": "6b347ac3f825697b2291664e",
+   "media_folder": "tiktok_daily/2026-12-30",
+   "created": "2026-12-29"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-30",
+   "slot": "2026-12-30T12:45:00-05:00",
+   "id": "sunset-meadow-ponies-jigsaw-puzzle",
+   "title": "Sunset Meadow Ponies",
+   "hook": "Need a gift for a horse lover?",
+   "music": "Hip Hop For Jazz Lovers Volume 5/Midnight Vinyl.mp3",
+   "buffer_post_id": "6b347ac4816c717eb7720c00",
+   "media_folder": "tiktok_daily/2026-12-30",
+   "created": "2026-12-29"
   }
  ]
 }
