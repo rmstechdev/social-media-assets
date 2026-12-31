@@ -702,6 +702,69 @@
    "buffer_post_id": "6b347ac4816c717eb7720c00",
    "media_folder": "tiktok_daily/2026-12-30",
    "created": "2026-12-29"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-31",
+   "slot": "2026-12-31T15:15:00-05:00",
+   "id": "cybersecurity-for-the-modern-family",
+   "title": "Cybersecurity for the Modern Family",
+   "hook": "Family online safety: where do you even start?",
+   "music": "LoFi Code Sessions/Debug Mode.mp3",
+   "buffer_post_id": "6b35cce5066df54c82db02c2",
+   "media_folder": "tiktok_daily/2026-12-31",
+   "created": "2026-12-30"
+  },
+  {
+   "brand": "apexlit",
+   "date": "2026-12-31",
+   "slot": "2026-12-31T19:45:00-05:00",
+   "id": "soulful-steampunk",
+   "title": "Soulful Steampunk",
+   "hook": "Done with mandalas?",
+   "music": "Hip Hop For Jazz Lovers Volume 5/Smoke in the Saxophone.mp3",
+   "buffer_post_id": "6b35cce52d966fc1e3f8996d",
+   "media_folder": "tiktok_daily/2026-12-31",
+   "created": "2026-12-30"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-31",
+   "slot": "2026-12-31T14:15:00-05:00",
+   "id": "step-slide-sessions-vol-1",
+   "title": "Step & Slide Sessions, Vol. 1",
+   "hook": "Try not to step in time while you wait on the microwave.",
+   "hook_type": "dare",
+   "music": "Step & Slide Sessions, Vol. 1/Step It Right.mp3",
+   "buffer_post_id": "6b35cce6bb0f54f22da6b0b8",
+   "media_folder": "tiktok_daily/2026-12-31",
+   "created": "2026-12-30",
+   "note": "moved from 12:45pm: existing DJ TikTok post at 12:15pm"
+  },
+  {
+   "brand": "djbombchelle",
+   "date": "2026-12-31",
+   "slot": "2026-12-31T17:15:00-05:00",
+   "id": "the-end-of-a-bad-day",
+   "title": "The End of a Bad Day",
+   "hook": "POV: you finally sit down at 9pm and nobody needs anything from you.",
+   "hook_type": "pov",
+   "music": "The End of a Bad Day/Evening Exhale.mp3",
+   "buffer_post_id": "6b35cce6066df54c82db02c5",
+   "media_folder": "tiktok_daily/2026-12-31",
+   "created": "2026-12-30"
+  },
+  {
+   "brand": "puzzlevybe",
+   "date": "2026-12-31",
+   "slot": "2026-12-31T12:45:00-05:00",
+   "id": "western-elegance-jigsaw-puzzle",
+   "title": "Western Elegance",
+   "hook": "Start with the hat or the horse?",
+   "music": "Lo-Fi Afrobeats Vol. 1/Lagos Nights.mp3",
+   "buffer_post_id": "6b35cce71ce30ac4b7434b85",
+   "media_folder": "tiktok_daily/2026-12-31",
+   "created": "2026-12-30"
   }
  ]
 }
