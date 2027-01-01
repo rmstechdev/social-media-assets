@@ -1,5 +1,8 @@
 {
-  "percent": 25,
-  "ends": "2026-12-31",
-  "starts": "2026-12-01"
+  "percent": 0,
+  "last_sale": {
+    "percent": 25,
+    "starts": "2026-12-01",
+    "ends": "2026-12-31"
+  }
 }
